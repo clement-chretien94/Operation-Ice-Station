@@ -1,18 +1,12 @@
 import { BrowserRouter, Routes, Route } from "react-router";
+import Stations from "./pages/Stations";
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route
-          path="/"
-          element={
-            <h1>
-              Hello world <i className="fa-brands fa-cloudflare"></i>
-            </h1>
-          }
-        />
-        <Route path="/test" element={<h1>Test</h1>} />
+        <Route path="/" element={<h1>Bienveue dans l'application OIS</h1>} />
+        <Route path="stations" element={<Stations />} />
       </Routes>
     </BrowserRouter>
   );
