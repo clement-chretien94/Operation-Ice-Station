@@ -4,7 +4,7 @@ export const ModuleTypeSubModules = {
     [ModuleType.hygiene]: {
       toilet_standard: {
         name: "Toilettes",
-        description: "Toilettes communes",
+        description: "Toilettes classiques, plutôt confortables",
         cost: 15000,
   
         presencePoint: {
@@ -86,7 +86,7 @@ export const ModuleTypeSubModules = {
     [ModuleType.rest]: {
       bed_bunk: {
         name: "Lit superposé",
-        description: "Lit superposé",
+        description: "Lits superposés",
         cost: 5000,
         
         presencePoint: {
@@ -106,7 +106,7 @@ export const ModuleTypeSubModules = {
       } as SubModule,
       bed_double: {
         name: "Lit double",
-        description: "Lit double",
+        description: "Lits doubles",
         cost: 3500,
         
         presencePoint: {
@@ -126,7 +126,7 @@ export const ModuleTypeSubModules = {
       } as SubModule,
       bed_single: {
         name: "Lit simple",
-        description: "Lit simple",
+        description: "Lits simples",
         cost: 2000,
         
         presencePoint: {
@@ -146,7 +146,7 @@ export const ModuleTypeSubModules = {
       } as SubModule,
       air_matress: {
         name: "Matelas gonflable",
-        description: "Matelas gonflable",
+        description: "Matelas gonflables posés par terre",
         cost: 500,
   
         presencePoint: {
@@ -166,7 +166,7 @@ export const ModuleTypeSubModules = {
       } as SubModule,
       common_room: {
         name: "Salle de repos",
-        description: "Salle de repos commune",
+        description: "Tables, canapés, télé",
         cost: 30000,
         
         presencePoint: {
@@ -188,7 +188,7 @@ export const ModuleTypeSubModules = {
     [ModuleType.hobbies]: {
       workout_room: {
         name: "Salle de sport",
-        description: "Salle de sport",
+        description: "Possède des machines de fitness",
         cost: 50000,
         
         presencePoint: {
@@ -206,11 +206,67 @@ export const ModuleTypeSubModules = {
         missionTypes: allMissionTypes,
         
       } as SubModule,
+      music_room: {
+        name: "Studio de musique",
+        description: "Possède des instruments de musique",
+        cost: 30000,
+        
+        presencePoint: {
+          [kpi.wellbeing]: 100,
+          [kpi.security]: -20,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: 0,
+        },
+        upgradePoint: {
+          [kpi.wellbeing]: 60,
+          [kpi.security]: -30,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: 0,
+        },
+        missionTypes: allMissionTypes,
+        
+      } as SubModule,
+      game_room: {
+        name: "Salle de jeux",
+        description: "Pour jouer à des jeux-vidéo ou des jeux de société",
+        cost: 25000,
+        
+        presencePoint: {
+          [kpi.wellbeing]: 100,
+          [kpi.security]: 10,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: -10,
+        },
+        upgradePoint: {
+          [kpi.wellbeing]: 60,
+          [kpi.security]: 20,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: -20,
+        },
+        missionTypes: allMissionTypes,
+        
+      } as SubModule,
+      cinema_studio: {
+        name: "Studio cinema",
+        description: "Possède l'équipement cinématographique de base",
+        cost: 30000,
+        
+        presencePoint: {
+          [kpi.wellbeing]: 100,
+          [kpi.security]: -20,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: 0,
+        },
+        upgradePoint: {
+          [kpi.wellbeing]: 60,
+          [kpi.security]: -30,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: 0,
+        },
+        missionTypes: allMissionTypes,
+        
+      } as SubModule,
     
-      /*
-      music_room: "Salle de musique",
-      game_room: "Salle de jeux",
-      cinema_room: "Salle de cinéma",*/
     },
     [ModuleType.technic]: {
       research_lab: {
