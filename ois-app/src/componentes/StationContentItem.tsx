@@ -10,6 +10,7 @@ interface StationContentItemProps {
   addHandler: (data: Module) => void;
   removeHandler: (data: Module) => void;
   upgradeHandler: (data: Module) => void;
+  icon: string;
 }
 
 export default function StationContentItem({
@@ -19,6 +20,7 @@ export default function StationContentItem({
   addHandler,
   removeHandler,
   upgradeHandler,
+  icon
 }: StationContentItemProps) {
   const MySwal = withReactContent(Swal)
   const handleAddModule = async () => {
@@ -62,7 +64,7 @@ export default function StationContentItem({
 
   return (
     <div className="bg-gray-100 p-4 rounded shadow-md">
-      <h4 className="text-lg font-bold mb-2">{title}</h4>
+      <h4 className="text-lg font-bold mb-2"><i className={"fa-solid fa-" + icon}></i> {title}</h4>
       <div className="flex flex-wrap gap-4">
         {data.map((item, index) => (
           <div

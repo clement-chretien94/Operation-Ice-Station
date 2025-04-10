@@ -49,9 +49,9 @@ export default function Station({
         <h2 className="text-xl font-bold mb-4">
           {stationMissionData.operationName}
         </h2>
-        <p>Nombre de personnes: {stationMissionData.nbPersonnes}</p>
-        <p>Argent: {availableMoney} €</p>
-        <p>Mission: {stationMissionData.mission.description}</p>
+        <p><i className="fa-solid fa-person"></i> Nombre de personnes: {stationMissionData.nbPersonnes}</p>
+        <p><i className="fa-solid fa-money-bill"></i> Argent: {availableMoney} € / {stationMissionData.money} €</p>
+        <p><i className="fa-solid fa-list"></i> Mission: {stationMissionData.mission.description}</p>
 
       </div>
       <div className="m-30"></div>

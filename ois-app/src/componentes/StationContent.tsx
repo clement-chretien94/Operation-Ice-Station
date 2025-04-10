@@ -71,12 +71,13 @@ export default function StationContent({
       <h3 className="text-lg font-bold mb-2">Contenu de la station</h3>
       <div className="flex flex-col gap-4">
         <StationContentItem
-          title="Hygiène"
+          title='Hygiène'
           type={ModuleType.hygiene}
           data={stationContent.filter(e => e.type === ModuleType.hygiene)}
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="restroom"
         />
         <StationContentItem
           title="Repos"
@@ -85,6 +86,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="restroom"
         />
         <StationContentItem
           title="Loisirs"
@@ -93,6 +95,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="restroom"
         />
         <StationContentItem
           title="Technique et métier"
@@ -101,6 +104,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="restroom"
         />
       </div>
     </div>
