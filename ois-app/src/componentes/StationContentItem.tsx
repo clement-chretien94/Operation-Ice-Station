@@ -7,10 +7,10 @@ interface StationContentItemProps {
   title: string;
   data: Module[];
   type: ModuleType;
+  icon: string;
   addHandler: (data: Module) => void;
   removeHandler: (data: Module) => void;
   upgradeHandler: (data: Module) => void;
-  icon: string;
 }
 
 export default function StationContentItem({
@@ -75,8 +75,6 @@ export default function StationContentItem({
             <p>{item.description}</p>
             <p>Coût: {item.cost} €</p>
             <p>Niveau: {item.lvl}</p>
-            { //<p>Type: {item.type}</p>
-            }
             <div className="flex justify-between mt-auto">
               <span
                 className="text-green-500 hover:text-green-700"
@@ -94,7 +92,7 @@ export default function StationContentItem({
           </div>
         ))}
         <button
-          className="p-2 w-48 h-48 border-blue-500 border-4 rounded shadow-sm text-4xl hover:bg-blue-100"
+          className={`p-2 w-48 h-48 border-blue-400 border-4 rounded shadow-sm text-4xl hover:bg-blue-100`}
           onClick={handleAddModule}
         >
           +

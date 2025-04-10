@@ -84,6 +84,7 @@ export default function StationContent({
     <div className="bg-white p-4 rounded shadow-md w-3/4 h-1/2 mt-4 overflow-x-auto">
       <h3 className="text-lg font-bold mb-2">Contenu de la station</h3>
       <div className="flex flex-col gap-4">
+
         <StationContentItem
           title='Hygiène'
           type={ModuleType.hygiene}

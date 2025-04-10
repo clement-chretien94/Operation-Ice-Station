@@ -64,20 +64,20 @@ export default function Stations() {
 
   return (
     <>
-      <header className="flex justify-between items-center bg-purple-700 text-white p-2 fixed w-full">
+      <header className="flex justify-between items-center bg-blue-400 text-white p-2 fixed w-full">
         <div className="flex items-center gap-4">
           <img src="/logo_header.png" className="w-50"></img>
           <nav className="flex gap-4">
         <button
-          className="p-2 bg-pink-500 rounded cursor-pointer"
+          className="p-2 bg-pink-500 rounded cursor-pointer font-bold"
           onClick={() => setNumStation(0)}
         >
           Station 1
         </button>
         <button
           className={`p-2 ${
-            year < 1 ? "bg-gray-300" : "bg-pink-500 cursor-pointer"
-          } rounded`}
+            year < 1 ? "bg-slate-400" : "bg-pink-500 cursor-pointer"
+          } rounded font-bold`}
           onClick={() => setNumStation(1)}
           disabled={year < 1}
         >
@@ -85,8 +85,8 @@ export default function Stations() {
         </button>
         <button
           className={`p-2 ${
-            year < 2 ? "bg-gray-300" : "bg-pink-500 cursor-pointer"
-          } rounded`}
+            year < 2 ? "bg-slate-400" : "bg-pink-500 cursor-pointer"
+          } rounded font-bold`}
           onClick={() => setNumStation(2)}
           disabled={year < 2}
         >
@@ -96,9 +96,9 @@ export default function Stations() {
         </div>
         <button
           disabled={year == 2}
-          className={`p-2 bg-blue-500 rounded ${
-            year == 2 ? "bg-gray-300" : "bg-blue-500 cursor-pointer"
-          } `}
+          className={`p-2 font-bold bg-green-600 rounded ${
+            year == 2 ? "bg-slate-400" : "bg-blue-500 cursor-pointer"
+          }`}
           onClick={() => {
             setNumStation(numStation + 1);
             setNextYear();
@@ -114,7 +114,7 @@ export default function Stations() {
           <i className="fa-solid fa-arrow-right"></i> Prochaine année
         </button>
       </header>
-      <main className="p-20 bg-sky-200">
+      <main className="p-10 bg-sky-200">
         <Station
           numStation={numStation}
           stationMissionData={stationsMission[numStation]}
