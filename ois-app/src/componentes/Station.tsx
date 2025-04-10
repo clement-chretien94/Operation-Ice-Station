@@ -36,6 +36,11 @@ export default function Station({
     .reduce((acc: number, module) => acc + (module.presencePoint?.[kpi.ecology] || 0), 0)
     + stationContent
     .reduce((acc: number, module) => acc + (module.upgradePoint?.[kpi.ecology] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes),
+
+    [kpi.efficiency]:  (stationContent
+      .reduce((acc: number, module) => acc + (module.presencePoint?.[kpi.efficiency] || 0), 0)
+      + stationContent
+      .reduce((acc: number, module) => acc + (module.upgradePoint?.[kpi.efficiency] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes),
   }
   console.log("Performance:", performance);
   return (
@@ -46,6 +51,7 @@ export default function Station({
           <p>Bien-être: {performance[kpi.wellbeing]}%</p>
           <p>Sécurité: {performance[kpi.security]}%</p>
           <p>Écologie: {performance[kpi.ecology]}%</p>
+          <p>Efficacité: {performance[kpi.efficiency]}%</p>
         </div>
         <h2 className="text-xl font-bold mb-4">
           {stationMissionData.operationName}

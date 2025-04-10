@@ -45,7 +45,7 @@ export type SubModule = {
   
 }
 export enum kpi {
-  wellbeing, security, ecology
+  wellbeing, security, ecology, efficiency
 }
 
 export const ModuleTypeSubModules = {
@@ -59,11 +59,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 25,
         [kpi.security]: 5,
         [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 20,
         [kpi.security]: 0,
         [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
       },
       
     } as SubModule,
@@ -75,11 +77,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
     shower_shared: {
@@ -90,11 +94,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: -2,
         [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 2,
         [kpi.security]: 0,
         [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
     shower_individual: {
@@ -105,11 +111,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 40,
         [kpi.security]: 15,
         [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 15,
         [kpi.security]: 0,
         [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
   },
@@ -122,11 +130,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
     bed_double: {
@@ -137,11 +147,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
     bed_single: {
@@ -152,11 +164,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
     air_matress: {
@@ -167,11 +181,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
     common_room: {
@@ -182,11 +198,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
   },
@@ -199,11 +217,13 @@ export const ModuleTypeSubModules = {
         [kpi.wellbeing]: 10,
         [kpi.security]: 5,
         [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 1,
         [kpi.security]: 0,
         [kpi.ecology]: 1,
+        [kpi.efficiency]: 0,
       },
     } as SubModule,
   
