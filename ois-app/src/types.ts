@@ -38,6 +38,7 @@ export enum ModuleType {
   rest = "Rest",
   hobbies = "Hobbies",
   technic = "Technique",
+  utilities = "Utilitaires",
 }
 
 

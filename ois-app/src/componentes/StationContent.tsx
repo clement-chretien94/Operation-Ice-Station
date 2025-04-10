@@ -120,6 +120,15 @@ export default function StationContent({
           upgradeHandler={upgradeStationContent}
           icon="gears"
         />
+        <StationContentItem
+          title="Utilitaires"
+          type={ModuleType.utilities}
+          data={stationContent.filter(e => e.type === ModuleType.utilities)}
+          addHandler={addStationContent}
+          removeHandler={removeStationContent}
+          upgradeHandler={upgradeStationContent}
+          icon="lightbulb"
+        />
       </div>
     </div>
   );

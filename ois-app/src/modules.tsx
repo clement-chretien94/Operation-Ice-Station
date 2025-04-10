@@ -389,4 +389,106 @@ export const ModuleTypeSubModules = {
       missionTypes: [MissionType.research],
     } as SubModule,
   },
+  [ModuleType.utilities]: {
+    water_recycler: {
+      name: "Récupérateur d'eau",
+      description: "Recycle l'eau et les urines",
+      cost: 100000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 10,
+        [kpi.security]: 100,
+        [kpi.ecology]: 100,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 5,
+        [kpi.security]: 10,
+        [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+      
+    } as SubModule,
+    air_filter: {
+      name: "Filtre d'air",
+      description: "Filtre d'air commun",
+      cost: 80000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 10,
+        [kpi.security]: -10,          
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 5,
+        [kpi.security]: -20,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+      
+    } as SubModule,
+    trashcan: {
+      name: "Poubelle",
+      description: "Grandes poubelles",
+      cost: 10000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 10,
+        [kpi.security]: 10,
+        [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 5,
+        [kpi.security]: 20,
+        [kpi.ecology]: 10,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+      
+    } as SubModule,
+    solar_panels: {
+      name: "Panneaux solaires",
+      description: "Produisent de l'electricité en été",
+      cost: 50000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 10,
+        [kpi.security]: -10,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 5,
+        [kpi.security]: -20,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+      
+    } as SubModule,
+    diesel_generator: {
+      name: "Générateur diesel",
+      description: "Produit de l'électricité toute l'année",
+      cost: 20000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 10,
+        [kpi.security]: -10,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 5,
+        [kpi.security]: -20,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+      
+    } as SubModule,
+  }
 };
