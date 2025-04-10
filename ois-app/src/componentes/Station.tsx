@@ -24,14 +24,13 @@ export default function Station({
     console.log("Calculating KPI for:", keyp);
     const content = stationContent.filter((module) => module.missionTypes.includes(stationMissionData.mission.type));
     console.log("Filtered content:", content);
-    return (content
-    .reduce((acc: number, module) => acc + (module.presencePoint?.[keyp] || 0), 0)
-    + content
-    .reduce((acc: number, module) => acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes);
+    return (
+      (content.reduce((acc: number, module) => acc + (module.presencePoint?.[keyp] || 0), 0) / stationMissionData.nbPersonnes)
+    + (content.reduce((acc: number, module) => acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes));
   }
 
   const performance = Object.values(kpi).reduce((acc, keyp) => {
-    acc[keyp as kpi] = calculateKpi(keyp as kpi);
+    acc[keyp as kpi] = Math.min(100, calculateKpi(keyp as kpi));
     return acc;
   }, {} as Record<kpi, number>);
 
@@ -49,9 +48,9 @@ export default function Station({
         <h2 className="text-xl font-bold mb-4">
           {stationMissionData.operationName}
         </h2>
-        <p>Nombre de personnes: {stationMissionData.nbPersonnes}</p>
-        <p>Argent: {availableMoney} €</p>
-        <p>Mission: {stationMissionData.mission.description}</p>
+        <p><i className="fa-solid fa-person"></i> Nombre de personnes: {stationMissionData.nbPersonnes}</p>
+        <p><i className="fa-solid fa-money-bill"></i> Argent: {availableMoney} € / {stationMissionData.money} €</p>
+        <p><i className="fa-solid fa-list"></i> Mission: {stationMissionData.mission.description}</p>
 
       </div>
       <div className="m-30"></div>

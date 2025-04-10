@@ -56,7 +56,8 @@ export default function Home() {
       <footer className=" text-gray-400 mt-8">
         <div className="flex justify-center items-center">
           <p className="text-lg font-bold">
-            Fièrement propulsé par <span className="text-amber-500">Amazon Web Services Europe</span>
+            { // Fièrement propulsé par <span className="text-amber-500">Amazon Web Services Europe</span>
+            }
           </p>
         </div>
       </footer>
