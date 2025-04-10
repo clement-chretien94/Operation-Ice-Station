@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Station from "../componentes/Station";
-import { StationContentData, StationData } from "../types";
+import { MissionType, StationContentData, StationData } from "../types";
 
 export default function Stations() {
   const stationsMission: StationData[] = [
@@ -8,19 +8,28 @@ export default function Stations() {
       operationName: "Pinguini",
       nbPersonnes: 5,
       money: 1000000000000000000 ,
-      mission: ["Mission 1", "Mission 2"],
+      mission: {
+        description: "Mission 1",
+        type: MissionType.supply,
+      },
     },
     {
       operationName: "Pinguini 2",
       nbPersonnes: 10,
       money: 20000000000000,
-      mission: ["Mission 3", "Mission 4"],
+      mission: {
+        description: "Mission 2",
+        type: MissionType.freight,
+      }
     },
     {
       operationName: "Pinguini 3",
       nbPersonnes: 15,
       money: 3000000000000000000,
-      mission: ["Mission 5", "Mission 6"],
+      mission: {
+        description: "Mission 3",
+        type: MissionType.research,
+      },
     },
   ];
 
@@ -53,7 +62,7 @@ export default function Stations() {
 
   return (
     <>
-      <header className="flex justify-between items-center bg-purple-700 text-white p-2">
+      <header className="flex justify-between items-center bg-purple-700 text-white p-2 fixed w-full">
         <div className="flex items-center gap-4">
           <h1>LOGO</h1>
           <nav className="flex gap-4">
@@ -90,7 +99,7 @@ export default function Stations() {
           <i className="fa-solid fa-arrow-right"></i> Prochaine année
         </button>
       </header>
-      <main>
+      <main className="p-20 bg-gray-100">
         <Station
           numStation={numStation}
           stationMissionData={stationsMission[numStation]}

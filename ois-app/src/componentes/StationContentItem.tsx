@@ -1,6 +1,7 @@
-import { kpi, Module, ModuleType, ModuleTypeSubModules } from "../types";
+import { kpi, MissionType, Module, ModuleType } from "../types";
 import Swal from 'sweetalert2'
 import withReactContent from 'sweetalert2-react-content'
+import { ModuleTypeSubModules } from "../modules";
 
 interface StationContentItemProps {
   title: string;
@@ -46,6 +47,7 @@ export default function StationContentItem({
       lvl: 1,
       nbEquipement: 0,
       type: type,
+      missionTypes: (ModuleTypeSubModules[type] as Record<string, { missionTypes: MissionType[] }>)[swalResult.value].missionTypes,
     };
     addHandler(newModule);
   };
