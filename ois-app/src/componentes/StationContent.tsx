@@ -21,7 +21,7 @@ export default function StationContent({
     if (newModule.cost > availableMoney) {
       MySwal.fire({
         title: "Pas assez d'argent",
-        text: "A pu sousou",
+        text: "Vous ne disposez de plus assez d'argent pour ajouter ce module",
         icon: "error"
       });
       return;
@@ -41,22 +41,33 @@ export default function StationContent({
     updateStationContent(updatedContent);
   };
 
-  const upgradeStationContent = (moduleToUpgrade: Module) => {
+  const upgradeStationContent = async (moduleToUpgrade: Module) => {
     if (moduleToUpgrade.cost * 0.10 > availableMoney) {
       MySwal.fire({
         title: "Pas assez d'argent",
-        text: "A pu sousou",
+        text: "Vous ne disposez de plus assez d'argent pour améliorer ce module",
         icon: "error"
       });
       return;
     }
+
+    const result = await MySwal.fire({
+      title: "Améliorer le module",
+      html: "Voulez-vous améliorer le module " + moduleToUpgrade.title + " ?<br/>Cette opération vous coûtera <b>" + Math.trunc(moduleToUpgrade.cost * 0.10) + " €</b>",
+      icon: "question",
+      showCancelButton: true,
+      confirmButtonText: "Améliorer",
+      cancelButtonText: "Annuler",
+    })
+    if (! result.isConfirmed) return;
+
     const updatedContent = stationContent.map((module) => {
       if (module === moduleToUpgrade) {
         const newLevel = module.lvl + 1;
         if (newLevel > 10) {
           MySwal.fire({
             title: "Niveau maximum atteint",
-            text: "Pu possible d'upgrader plu",
+            text: "Il n'est plus possible d'augmenter le niveau de ce module",
             icon: "error"
           });
           return module;

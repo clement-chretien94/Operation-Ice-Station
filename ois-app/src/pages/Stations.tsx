@@ -114,7 +114,7 @@ export default function Stations() {
           <i className="fa-solid fa-arrow-right"></i> Prochaine année
         </button>
       </header>
-      <main className="p-20 bg-gray-100">
+      <main className="p-20 bg-sky-200">
         <Station
           numStation={numStation}
           stationMissionData={stationsMission[numStation]}

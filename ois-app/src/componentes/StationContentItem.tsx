@@ -26,7 +26,7 @@ export default function StationContentItem({
   const handleAddModule = async () => {
     let choices: Record<string, string> = {};
     Object.entries(ModuleTypeSubModules[type]).forEach(([key, value]) => {
-      choices[key] = value.name;
+      choices[key] = value.name + (" - " + value.cost + " €");
     });
     const swalResult = await MySwal.fire({
       title: "Quel module voulez-vous ajouter ?",
@@ -35,13 +35,13 @@ export default function StationContentItem({
       
       inputPlaceholder: "Sélectionnez un module",
       showCancelButton: true,
-      confirmButtonText: "Oui",
-      cancelButtonText: "Non",
+      confirmButtonText: "Ajouter",
+      cancelButtonText: "Annuler",
     })
     if (!swalResult.isConfirmed)  return;
 
     const newModule: Module = {
-      title: choices[swalResult.value],
+      title: (ModuleTypeSubModules[type] as Record<string, { name : string }>)[swalResult.value].name,
       description: (ModuleTypeSubModules[type] as Record<string, { description: string }>)[swalResult.value].description,
       cost: (ModuleTypeSubModules[type] as Record<string, { cost: number }>)[swalResult.value].cost,
       presencePoint: (ModuleTypeSubModules[type] as Record<string, { presencePoint: Record<kpi, number> }>)[swalResult.value].presencePoint,
@@ -54,7 +54,7 @@ export default function StationContentItem({
     addHandler(newModule);
   };
 
-  const handleIncrementModule = (index: number) => {
+  const handleIncrementModule = async (index: number) => {
     upgradeHandler(data[index]);
   };
 
@@ -77,18 +77,20 @@ export default function StationContentItem({
             <p>Niveau: {item.lvl}</p>
             { //<p>Type: {item.type}</p>
             }
-            <button
-              className="text-green-500 hover:text-green-700"
-              onClick={() => handleIncrementModule(index)}
-            >
-              Augmenter Niveau
-            </button>
-            <button
-              className="text-red-500 hover:text-red-700"
-              onClick={() => handleDeleteModule(index)}
-            >
-              Supprimer
-            </button>
+            <div className="flex justify-between mt-auto">
+              <span
+                className="text-green-500 hover:text-green-700"
+                onClick={() => handleIncrementModule(index)}
+              >
+                <i className="fa-solid fa-plus cursor-pointer"></i>
+              </span>
+              <span
+                className="text-red-500 hover:text-red-700"
+                onClick={() => handleDeleteModule(index)}
+              >
+                <i className="fa-solid fa-trash-can cursor-pointer"></i>
+              </span>
+            </div>
           </div>
         ))}
         <button
