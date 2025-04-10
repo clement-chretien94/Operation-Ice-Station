@@ -1,38 +1,70 @@
-import { Module, StationContentData } from "../types";
+import { Module, ModuleType, StationContentData } from "../types";
 import StationContentItem from "./StationContentItem";
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
 
 interface StationContentProps {
   stationContent: StationContentData;
+  availableMoney: number;
   updateStationContent: (content: StationContentData) => void;
 }
 
 export default function StationContent({
   stationContent,
   updateStationContent,
+  availableMoney
 }: StationContentProps) {
-  const handleUpdateHygiene = (newHygiene: Module[]) => {
-    const updatedContent = {
+  const MySwal = withReactContent(Swal)
+  const addStationContent = (newModule: Module) => {
+    if (newModule.cost > availableMoney) {
+      MySwal.fire({
+        title: "Pas assez d'argent",
+        text: "A pu sousou",
+        icon: "error"
+      });
+      return;
+    }
+    const updatedContent = [
       ...stationContent,
-      hygiene: newHygiene,
-    };
+      newModule,
+    ];
     updateStationContent(updatedContent);
   };
 
-  const handleUpdateRest = (newRest: Module[]) => {
-    const updatedContent = {
-      ...stationContent,
-      rest: newRest,
-    };
+  const removeStationContent = (moduleToRemove: Module) => {
+    const updatedContent = stationContent.filter(
+      (module) => module !== moduleToRemove
+    );
     updateStationContent(updatedContent);
   };
 
-  const handleUpdateHobbies = (newHobbies: Module[]) => {
-    const updatedContent = {
-      ...stationContent,
-      hobbies: newHobbies,
-    };
+  const upgradeStationContent = (moduleToUpgrade: Module) => {
+    if (moduleToUpgrade.cost * 0.10 > availableMoney) {
+      MySwal.fire({
+        title: "Pas assez d'argent",
+        text: "A pu sousou",
+        icon: "error"
+      });
+      return;
+    }
+    const updatedContent = stationContent.map((module) => {
+      if (module === moduleToUpgrade) {
+        const newLevel = module.lvl + 1;
+        if (newLevel > 10) {
+          MySwal.fire({
+            title: "Niveau maximum atteint",
+            text: "Pu possible d'upgrader plu",
+            icon: "error"
+          });
+          return module;
+        }
+        return { ...module, lvl: newLevel };
+      }
+      return module;
+    });
     updateStationContent(updatedContent);
   };
+
 
   return (
     <div className="bg-white p-4 h-1/2 rounded shadow-md w-1/2 mt-4 overflow-x-auto">
@@ -40,18 +72,35 @@ export default function StationContent({
       <div className="flex flex-col gap-4">
         <StationContentItem
           title="Hygiène"
-          data={stationContent.hygiene}
-          onUpdate={handleUpdateHygiene}
+          type={ModuleType.hygiene}
+          data={stationContent.filter(e => e.type === ModuleType.hygiene)}
+          addHandler={addStationContent}
+          removeHandler={removeStationContent}
+          upgradeHandler={upgradeStationContent}
         />
         <StationContentItem
           title="Repos"
-          data={stationContent.rest}
-          onUpdate={handleUpdateRest}
+          type={ModuleType.rest}
+          data={stationContent.filter(e => e.type === ModuleType.rest)}
+          addHandler={addStationContent}
+          removeHandler={removeStationContent}
+          upgradeHandler={upgradeStationContent}
         />
         <StationContentItem
           title="Loisirs"
-          data={stationContent.hobbies}
-          onUpdate={handleUpdateHobbies}
+          type={ModuleType.hobbies}
+          data={stationContent.filter(e => e.type === ModuleType.hobbies)}
+          addHandler={addStationContent}
+          removeHandler={removeStationContent}
+          upgradeHandler={upgradeStationContent}
+        />
+        <StationContentItem
+          title="Technique et métier"
+          type={ModuleType.technic}
+          data={stationContent.filter(e => e.type === ModuleType.technic)}
+          addHandler={addStationContent}
+          removeHandler={removeStationContent}
+          upgradeHandler={upgradeStationContent}
         />
       </div>
     </div>

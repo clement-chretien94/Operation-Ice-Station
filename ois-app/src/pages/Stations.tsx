@@ -7,43 +7,32 @@ export default function Stations() {
     {
       operationName: "Pinguini",
       nbPersonnes: 5,
-      money: 1000,
+      money: 1000000000000000000 ,
       mission: ["Mission 1", "Mission 2"],
     },
     {
       operationName: "Pinguini 2",
       nbPersonnes: 10,
-      money: 2000,
+      money: 20000000000000,
       mission: ["Mission 3", "Mission 4"],
     },
     {
       operationName: "Pinguini 3",
       nbPersonnes: 15,
-      money: 3000,
+      money: 3000000000000000000,
       mission: ["Mission 5", "Mission 6"],
     },
   ];
 
   const [stationOneContent, setStationOneContent] =
-    useState<StationContentData>({
-      hygiene: [],
-      rest: [],
-      hobbies: [],
-    });
+    useState<StationContentData>([]);
+
 
   const [stationTwoContent, setStationTwoContent] =
-    useState<StationContentData>({
-      hygiene: [],
-      rest: [],
-      hobbies: [],
-    });
+    useState<StationContentData>([]);
 
   const [stationThreeContent, setStationThreeContent] =
-    useState<StationContentData>({
-      hygiene: [],
-      rest: [],
-      hobbies: [],
-    });
+    useState<StationContentData>([]);
 
   const [numStation, setNumStation] = useState(0);
   const [year, setYear] = useState(0);
@@ -65,33 +54,41 @@ export default function Stations() {
   return (
     <>
       <header className="flex justify-between items-center bg-purple-700 text-white p-2">
-        <h1>LOGO</h1>
-        <nav className="flex gap-4">
-          <button
-            className="p-2 bg-pink-500 rounded cursor-pointer"
-            onClick={() => setNumStation(0)}
-          >
-            Station 1
-          </button>
-          <button
-            className={`p-2 ${
-              year < 1 ? "bg-gray-300" : "bg-pink-500 cursor-pointer"
-            } rounded`}
-            onClick={() => setNumStation(1)}
-            disabled={year < 1}
-          >
-            Station 2
-          </button>
-          <button
-            className={`p-2 ${
-              year < 2 ? "bg-gray-300" : "bg-pink-500 cursor-pointer"
-            } rounded`}
-            onClick={() => setNumStation(2)}
-            disabled={year < 2}
-          >
-            Station 3
-          </button>
-        </nav>
+        <div className="flex items-center gap-4">
+          <h1>LOGO</h1>
+          <nav className="flex gap-4">
+        <button
+          className="p-2 bg-pink-500 rounded cursor-pointer"
+          onClick={() => setNumStation(0)}
+        >
+          Station 1
+        </button>
+        <button
+          className={`p-2 ${
+            year < 1 ? "bg-gray-300" : "bg-pink-500 cursor-pointer"
+          } rounded`}
+          onClick={() => setNumStation(1)}
+          disabled={year < 1}
+        >
+          Station 2
+        </button>
+        <button
+          className={`p-2 ${
+            year < 2 ? "bg-gray-300" : "bg-pink-500 cursor-pointer"
+          } rounded`}
+          onClick={() => setNumStation(2)}
+          disabled={year < 2}
+        >
+          Station 3
+        </button>
+          </nav>
+        </div>
+        <button
+          className={`p-2 bg-blue-500 rounded cursor-pointer `}
+          onClick={() => (setNumStation(numStation + 1 ), setNextYear())}
+        >
+          <i className="fa-solid fa-arrow-right"></i> Prochaine année
+        </button>
       </header>
       <main>
         <Station
@@ -104,7 +101,6 @@ export default function Stations() {
               ? stationTwoContent
               : stationThreeContent
           }
-          setNextYear={setNextYear}
           setStationContent={setStationContent}
         />
       </main>

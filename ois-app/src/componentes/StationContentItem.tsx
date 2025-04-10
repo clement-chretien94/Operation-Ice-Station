@@ -1,38 +1,61 @@
-import { Module } from "../types";
+import { kpi, Module, ModuleType, ModuleTypeSubModules } from "../types";
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
 
 interface StationContentItemProps {
   title: string;
   data: Module[];
-  onUpdate: (data: Module[]) => void;
+  type: ModuleType;
+  addHandler: (data: Module) => void;
+  removeHandler: (data: Module) => void;
+  upgradeHandler: (data: Module) => void;
 }
 
 export default function StationContentItem({
   title,
   data,
-  onUpdate,
+  type,
+  addHandler,
+  removeHandler,
+  upgradeHandler,
 }: StationContentItemProps) {
-  const handleAddModule = () => {
+  const MySwal = withReactContent(Swal)
+  const handleAddModule = async () => {
+    let choices: Record<string, string> = {};
+    Object.entries(ModuleTypeSubModules[type]).forEach(([key, value]) => {
+      choices[key] = value.name;
+    });
+    const swalResult = await MySwal.fire({
+      title: "Quel module voulez-vous ajouter ?",
+      input: "select",
+      inputOptions: choices,
+      
+      inputPlaceholder: "Sélectionnez un module",
+      showCancelButton: true,
+      confirmButtonText: "Oui",
+      cancelButtonText: "Non",
+    })
+    if (!swalResult.isConfirmed)  return;
+
     const newModule: Module = {
-      title: "Nouveau module",
-      description: "Description du module",
-      cost: 0,
+      title: choices[swalResult.value],
+      description: (ModuleTypeSubModules[type] as Record<string, { description: string }>)[swalResult.value].description,
+      cost: (ModuleTypeSubModules[type] as Record<string, { cost: number }>)[swalResult.value].cost,
+      presencePoint: (ModuleTypeSubModules[type] as Record<string, { presencePoint: Record<kpi, number> }>)[swalResult.value].presencePoint,
+      upgradePoint: (ModuleTypeSubModules[type] as Record<string, { upgradePoint: Record<kpi, number> }>)[swalResult.value].upgradePoint,
       lvl: 1,
       nbEquipement: 0,
-      type: "Type",
+      type: type,
     };
-    onUpdate([...data, newModule]);
+    addHandler(newModule);
   };
 
   const handleIncrementModule = (index: number) => {
-    const updatedData = data.map((module, i) =>
-      i === index ? { ...module, lvl: module.lvl + 1 } : module
-    );
-    onUpdate(updatedData);
+    upgradeHandler(data[index]);
   };
 
   const handleDeleteModule = (index: number) => {
-    const updatedData = data.filter((_, i) => i !== index);
-    onUpdate(updatedData);
+    removeHandler(data[index]);
   };
 
   return (
@@ -48,7 +71,8 @@ export default function StationContentItem({
             <p>{item.description}</p>
             <p>Coût: {item.cost} €</p>
             <p>Niveau: {item.lvl}</p>
-            <p>Type: {item.type}</p>
+            { //<p>Type: {item.type}</p>
+            }
             <button
               className="text-green-500 hover:text-green-700"
               onClick={() => handleIncrementModule(index)}
