@@ -1,4 +1,4 @@
-import { kpi, Module, StationContentData, StationData } from "../types";
+import { kpi, StationContentData, StationData } from "../types";
 import StationContent from "./StationContent";
 
 interface StationProps {
