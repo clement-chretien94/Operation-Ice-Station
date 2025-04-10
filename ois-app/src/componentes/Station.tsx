@@ -24,10 +24,9 @@ export default function Station({
     console.log("Calculating KPI for:", keyp);
     const content = stationContent.filter((module) => module.missionTypes.includes(stationMissionData.mission.type));
     console.log("Filtered content:", content);
-    return (content
-    .reduce((acc: number, module) => acc + (module.presencePoint?.[keyp] || 0), 0) / stationMissionData.nbPersonnes
-    + content
-    .reduce((acc: number, module) => acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes);
+    return (
+      (content.reduce((acc: number, module) => acc + (module.presencePoint?.[keyp] || 0), 0) / stationMissionData.nbPersonnes)
+    + (content.reduce((acc: number, module) => acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes));
   }
 
   const performance = Object.values(kpi).reduce((acc, keyp) => {
