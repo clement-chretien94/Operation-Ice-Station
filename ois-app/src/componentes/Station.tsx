@@ -64,8 +64,10 @@ export default function Station({
   return (
     <div className="flex flex-col items-center justify-center ">
       <div className="bg-white p-4 rounded shadow-md w-full m-2 fixed top-12 z-10">
+        <h1 className="text-xl font-bold mb-4">
+          {stationMissionData.operationName}
+        </h1>
         <div className="flex justify-between mb-4 p-4 bg-gray-200 rounded">
-          {/* Mettre des vrai valeurs ici */}
           <p>
             <i className="fa-solid fa-face-smile"></i> Bien-être:{" "}
             {performance[kpi.wellbeing]}%
@@ -83,9 +85,6 @@ export default function Station({
             {performance[kpi.efficiency]}%
           </p>
         </div>
-        <h2 className="text-xl font-bold mb-4">
-          {stationMissionData.operationName}
-        </h2>
         <p>
           <i className="fa-solid fa-person"></i> Nombre de personnes:{" "}
           {stationMissionData.nbPersonnes}
