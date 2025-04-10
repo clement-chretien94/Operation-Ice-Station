@@ -41,10 +41,10 @@ export default function Station({
       <div className="bg-white p-4 rounded shadow-md w-full m-2 fixed top-12 z-10">
         <div className="flex justify-between mb-4 p-4 bg-gray-200 rounded">
           {/* Mettre des vrai valeurs ici */}
-          <p>Bien-être: {performance[kpi.wellbeing]}%</p>
-          <p>Sécurité: {performance[kpi.security]}%</p>
-          <p>Écologie: {performance[kpi.ecology]}%</p>
-          <p>Efficacité: {performance[kpi.efficiency]}%</p>
+          <p><i className="fa-solid fa-face-smile"></i> Bien-être: {performance[kpi.wellbeing]}%</p>
+          <p><i className="fa-solid fa-shield-halved"></i> Sécurité: {performance[kpi.security]}%</p>
+          <p><i className="fa-solid fa-leaf"></i> Écologie: {performance[kpi.ecology]}%</p>
+          <p><i className="fa-solid fa-bolt"></i> Efficacité: {performance[kpi.efficiency]}%</p>
         </div>
         <h2 className="text-xl font-bold mb-4">
           {stationMissionData.operationName}

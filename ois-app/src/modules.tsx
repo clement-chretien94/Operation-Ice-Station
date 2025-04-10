@@ -7,19 +7,19 @@ export const ModuleTypeSubModules = {
         description: "Toilettes communes",
         cost: 15000,
   
-          presencePoint: {
-            [kpi.wellbeing]: 25,
-            [kpi.security]: 5,
-            [kpi.ecology]: 0,
-            [kpi.efficiency]: 0,
-          },
-          upgradePoint: {
-            [kpi.wellbeing]: 20,
-            [kpi.security]: 0,
-            [kpi.ecology]: 0,
-            [kpi.efficiency]: 0,
-          },
-          missionTypes: allMissionTypes,
+        presencePoint: {
+          [kpi.wellbeing]: 25,
+          [kpi.security]: 5,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: 0,
+        },
+        upgradePoint: {
+          [kpi.wellbeing]: 20,
+          [kpi.security]: 0,
+          [kpi.ecology]: 0,
+          [kpi.efficiency]: 0,
+        },
+        missionTypes: allMissionTypes,
         
       } as SubModule,
       toilet_dry: {
@@ -203,7 +203,7 @@ export const ModuleTypeSubModules = {
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
-        missionTypes: [MissionType.supply, MissionType.freight, MissionType.research],
+        missionTypes: allMissionTypes,
         
       } as SubModule,
     
@@ -230,7 +230,7 @@ export const ModuleTypeSubModules = {
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
-        missionTypes: [MissionType.supply, MissionType.freight, MissionType.research],
+        missionTypes: allMissionTypes,
       } as SubModule,
     }
   };
