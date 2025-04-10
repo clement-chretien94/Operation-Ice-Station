@@ -26,7 +26,7 @@ export default function StationContentItem({
   const handleAddModule = async () => {
     let choices: Record<string, string> = {};
     Object.entries(ModuleTypeSubModules[type]).forEach(([key, value]) => {
-      choices[key] = value.name + (" - " + value.cost + " €");
+      choices[key] = value.name + (" - " + value.cost.toLocaleString("fr-FR", { style: "currency", currency: "EUR" }));
     });
     const swalResult = await MySwal.fire({
       title: "Quel module voulez-vous ajouter ?",
@@ -73,7 +73,7 @@ export default function StationContentItem({
           >
             <h5 className="font-semibold">{item.title}</h5>
             <p>{item.description}</p>
-            <p>Coût: {item.cost} €</p>
+            <p>Coût: {item.cost.toLocaleString("fr-FR", { style: "currency", currency: "EUR" })}</p>
             <p>Niveau: {item.lvl}</p>
             <div className="flex justify-between mt-auto">
               <span

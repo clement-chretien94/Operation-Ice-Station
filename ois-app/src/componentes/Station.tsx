@@ -68,14 +68,14 @@ export default function Station({
           {stationMissionData.operationName}
         </h1>
         <div className="flex justify-between mb-4 p-4 border-black border rounded text-xl">
-          <p><i className="fa-solid fa-face-smile text-yellow-600"></i> Bien-être: {performance[kpi.wellbeing]}%</p>
-          <p><i className="fa-solid fa-shield-halved text-blue-600"></i> Sécurité: {performance[kpi.security]}%</p>
-          <p><i className="fa-solid fa-leaf text-green-600"></i> Écologie: {performance[kpi.ecology]}%</p>
-          <p><i className="fa-solid fa-bolt text-yellow-300"></i> Efficacité: {performance[kpi.efficiency]}%</p>
+          <p><i className="fa-solid fa-face-smile text-yellow-600"></i> Bien-être: {performance[kpi.wellbeing].toFixed(2)}%</p>
+          <p><i className="fa-solid fa-shield-halved text-blue-600"></i> Sécurité: {performance[kpi.security].toFixed(2)}%</p>
+          <p><i className="fa-solid fa-leaf text-green-600"></i> Écologie: {performance[kpi.ecology].toFixed(2)}%</p>
+          <p><i className="fa-solid fa-bolt text-yellow-300"></i> Efficacité: {performance[kpi.efficiency].toFixed(2)}%</p>
         </div>
         <div className="flex justify-between mb-4 pl-20 pr-20">
           <p><i className="fa-solid fa-person text"></i> Nombre de personnes: <b>{stationMissionData.nbPersonnes}</b></p>
-          <p><i className="fa-solid fa-money-bill"></i> Argent: <b>{availableMoney} €</b> / {stationMissionData.money} €</p>
+          <p><i className="fa-solid fa-money-bill"></i> Argent: <b>{availableMoney.toLocaleString("fr-FR", { style: "currency", currency: "EUR" })}</b> / {stationMissionData.money.toLocaleString("fr-FR", { style: "currency", currency: "EUR" })}</p>
           <p><i className="fa-solid fa-list"></i> Mission: <b>{stationMissionData.mission.description}</b></p>
         </div>
       </div>
