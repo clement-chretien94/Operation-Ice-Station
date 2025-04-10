@@ -3,13 +3,13 @@
 - Nom du groupe : JavaScript Wizards (JSW)
 - Membres du groupe : Mélissa Wanner, Florian Schmuck, Clément Chrétien, et Juliette Jean
 - Liens vers les évaluations T4 :
-  - [lien de l'évaluateur 1 : ](./Evaluations/evaluation-Fella_Bennounas.md)
-  - [lien de l'évaluateur 2 : ](./Evaluations/evaluation-Yvann_Duublanc--Soubigou.md)
-  - [lien de l'évaluateur 3 : ](./Evaluations/evaluation-Liam_Guilleux--Riff.md)
-  - [lien de l'évaluateur 4 : ](./Evaluations/evaluation-Maxime_Malys.md)
-  - [lien de l'évaluateur 5 : ](./Evaluations/evaluation-Romert_Payasli.md)
-  - [lien de l'évaluateur 6 : ](./Evaluations/evaluation-Guillaume_Simon.md)
-  - [lien de l'évaluateur 7 : ](./Evaluations/evaluation-Nils_Wilhelm.md)
+  - [lien du formulaire d'évaluation de Fella Bennounas: ](./Evaluations/evaluation-Fella_Bennounas.md)
+  - [lien du formulaire d'évaluation d'Yvann Dublanc--Soubigou: ](./Evaluations/evaluation-Yvann_Duublanc--Soubigou.md)
+  - [lien du formulaire d'évaluation de Liam Guilleux--Riff : ](./Evaluations/evaluation-Liam_Guilleux--Riff.md)
+  - [lien du formulaire d'évaluation de Maxime Malys : ](./Evaluations/evaluation-Maxime_Malys.md)
+  - [lien du formulaire d'évaluation de Romert Payalis : ](./Evaluations/evaluation-Romert_Payasli.md)
+  - [lien du formulaire d'évaluation de Guillaume Simon : ](./Evaluations/evaluation-Guillaume_Simon.md)
+  - [lien du formulaire d'évaluation de Nils Wilhem : ](./Evaluations/evaluation-Nils_Wilhelm.md)
 
 
 
@@ -29,13 +29,22 @@
 
 ### Captures d'écran
 
+[capture d'écran de la page d'accueil du jeu : ](./ecran_d_accueil.png)
+[capture d'écran de la page de jeu ](./ecran_de_jeu.png)
+
 ### Procédures d'installation et d'exécution
+
+**à remplir**
+
+[lien du jeu : ](https://ois.flo-x.fr/)
 
 ## Cahier des charges
 
 ### Objectifs pédagogiques
 
 **Comprendre les enjeux scientifiques, humains et environnementaux liés à l’implantation et à la gestion d’une station de recherche en Antarctique, un milieu extrême hostile.**
+
+#### Objectifs pédagogiques avancés 
 
 **1. Comprendre l’environnement antarctique**
 Identifier les caractéristiques géographiques, climatiques et les contraintes de vie liées à ce milieu extrême et isolé.
@@ -44,21 +53,10 @@ Analyser les enjeux de conception, de construction et de gestion durable d'une s
 **3. Explorer les dimensions humaines**
 Comprendre les impacts psychologiques, culturels et sociaux de la vie en communauté dans un environnement isolé et multiculturel.
 
-#### Objectifs pédagogiques avancés 
-
-**Décourverte des enjeux scientifiques**
-- Comprendre les contraintes liées à la vie dans un environnement isolé, froid et difficilement accessible.
-- Expliquer l'importance de la recherche en Antarctique pour la compréhension du climat terrestre et du changement climatique.
-- Découvrir les différentes disciplines scientifiques pratiquées en Antarctique (glaciologie, astronomie, médecine, … ).
-
-**Analyses des solutions d'ingénierie**
-
-- Analyser les défis techniques et logistiques de la construction et de l’entretien d’une station en milieu extrême.
-- Apprendre à optimiser l’espace, les ressources et la logistique dans un environnement isolé.
-- Prendre en compte les contraintes énergétiques, de sécurité et d’approvisionnement.
-
 #### Références
 
+[lien de la version numérique du livre de Giulia Foscari : Antarctic Resolution](https://antarctic-resolution.org/)
+[lien du flyer de présentation de la station Concordia](https://institut-polaire.fr/wp-content/uploads/2021/06/Flyer_Concordia.pdf)
 ### Description des fonctionnalités
 
 #### Déroulement d'une partie
@@ -67,14 +65,18 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 - À chaque validation de vos actions, le jeu simule le passage d’une année pour évaluer l’impact de vos choix (construction, logistique, bien-être, écologie…).
 - La difficulté augmente à chaque manche.
 - Vous pouvez revenir sur les installations précédentes pour les améliorer selon de nouvelles contraintes (augmentation du personnel, baisse de budget…).
+- Vous avez 4 indicateurs qui évolueront automatiquement tout au long de votre partie : 
+  - Le bien-être des habitants,
+  - La sécurité des habitants,
+  - Le respect écologique,
+  - L'éfficacité des équipes scientifique et technique 
 
 **Création des stations**
 
 *1re station : Pinguini*
 
 - Vous intégrez plusieurs composants architecturaux disponibles selon votre budget, répartis entre les modules : hygiène, repos, loisirs, technique, métiers.
-- Chaque action influence vos jauges : bien-être, sécurité, écologie.
-  - À vous de faire preuve d’ingéniosité pour atteindre vos objectifs !
+- Chaque action influence vos jauges : bien-être, sécurité, écologie, à vous de faire preuve d’ingéniosité pour atteindre vos objectifs !
 - Une fois vos choix validés, une année passe et un bilan est affiché :
   - Soyez attentif lors du compte-rendu, car les critères de la station peuvent avoir évolué.
 - Fin de la première manche : vous débloquez la deuxième station !
@@ -101,19 +103,16 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 **Bandeau supérieur :**
 
-- Bouton “Opération : Ice Station” : Fin de la partie en cours et retour à l’accueil
+- Bouton “*Opération : Ice Station*” : Fin de la partie en cours et retour à l’accueil
 - Boutons de navigation par station : une station débloquée par tour
-- Bouton “→ Prochaine année” : permet de valider les actions et passer à l’année suivante
+- Bouton “*→ Prochaine année*” : permet de valider les actions et passer à l’année suivante
 
 **Bandeau récapitulatif (statique) :**
 
 - Nom de la station
-- Indicateurs clés en pourcentage :
-
-  - Bien-être 
-  - Sécurité
-  - Respect de l’écologie
-  - Efficacité des équipes scientifique et technique
+- Indicateurs clés en pourcentage : bien-être, sécurité, respect de l’écologie et l'éfficacité des équipes scientifique et technique
+  - Calcul des indicateurs : 
+  **à remplir**
 
 - Cahier des charges :
 
@@ -124,13 +123,44 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 **Modules de construction :**
 
 - Chaque module propose plusieurs éléments architecturaux avec leur coût respectif
-- Chaque module peut être modifié ou supprimé 
+- Les modules et leur éléments : 
+  - Hygiène : 
+    - Toilettes : 15 000 euros
+    - Toilette sèche : 1 000 euros
+    - Douche commune: 30 000 euros
+    - Douches individuelles : 31 000 euros
+  - Repos :
+    - Lit superposé : 5 000 euros
+    - Lit double : 3 500 euros
+    - Lit simple : 2 000 euros
+    - Matelas gonflable : 500 euros
+    - Salle de repos : 30 000 euros
+  - Loisir :
+    - Salle de sport : 50 000 euros
+    - Studio de musique : 30 000 euros
+    - Salle de jeux : 25 000 euros
+    - Studio cinema : 30 000 euros
+  - Technique et métier : 
+    - Labo de recherche : 150 000 euros
+    - Espace de stockage : 50 000 euros
+    - Garage : 15 000 euros
+    - Labo informatique : 15 000 euros
+    - Salle de machines scientifiques : 100 000 euros
+  - Utilitaires : 
+    - Récupérateur d'eau : 10 0000 euros
+    - Filtre d'air : 80 000 euros
+    - Poubelle : 10 000 euros
+    - Panneaux solaires : 50 000 euros
+    - Générateur diesel : 20 000 euros
+- Chaque module peut être modifié ou supprimé :
+  **à remplir**
+
 
 ### Contraintes de développement
 
-Tout ce qui doit encadrer le développement.
+**à remplir**
 
 ### Fonctionnalités et scénarios avancés
 
-Pareil, mais qui nécessite plus de developpement.
+**à remplir**
 
