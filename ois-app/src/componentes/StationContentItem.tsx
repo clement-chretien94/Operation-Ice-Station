@@ -30,7 +30,7 @@ export default function StationContentItem({
     });
     const swalResult = await MySwal.fire({
       title: "Quel module voulez-vous ajouter ?",
-      input: "select",
+      input: "radio",
       inputOptions: choices,
       
       inputPlaceholder: "Sélectionnez un module",
