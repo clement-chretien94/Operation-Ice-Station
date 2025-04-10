@@ -1,6 +1,8 @@
 import { useState } from "react";
 import Station from "../componentes/Station";
 import { MissionType, StationContentData, StationData } from "../types";
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
 
 export default function Stations() {
   const stationsMission: StationData[] = [
@@ -64,7 +66,7 @@ export default function Stations() {
     <>
       <header className="flex justify-between items-center bg-purple-700 text-white p-2 fixed w-full">
         <div className="flex items-center gap-4">
-          <h1>LOGO</h1>
+          <img src="/logo_header.png" className="w-50"></img>
           <nav className="flex gap-4">
         <button
           className="p-2 bg-pink-500 rounded cursor-pointer"
@@ -93,8 +95,21 @@ export default function Stations() {
           </nav>
         </div>
         <button
-          className={`p-2 bg-blue-500 rounded cursor-pointer `}
-          onClick={() => (setNumStation(numStation + 1 ), setNextYear())}
+          disabled={year == 2}
+          className={`p-2 bg-blue-500 rounded ${
+            year == 2 ? "bg-gray-300" : "bg-blue-500 cursor-pointer"
+          } `}
+          onClick={() => {
+            setNumStation(numStation + 1);
+            setNextYear();
+            const MySwal = withReactContent(Swal)
+
+            MySwal.fire({
+              title: "Nouvelle année,\nNouvelle mission,\nNouvelle station !",
+              text: "Mais n'oubliez pas de continuer à bien gérer les stations précédentes !",
+              icon: "success"
+            });
+          }}
         >
           <i className="fa-solid fa-arrow-right"></i> Prochaine année
         </button>

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { kpi, StationContentData, StationData } from "../types";
 import StationContent from "./StationContent";
 
@@ -14,12 +15,17 @@ export default function Station({
   stationContent,
   setStationContent,
 }: StationProps) {
+  const [moneyLost, setMoneyLost] = useState(0);
   const updateStationContent = (newContent: StationContentData) => {
     setStationContent(numStation, newContent); // Met à jour le contenu de la station actuelle
   };
 
+  const increaseMoneyLost = (moneyLostNow: number) => {
+    setMoneyLost(moneyLost + moneyLostNow);
+  }
   console.log("Station content:", stationContent);
-  const availableMoney = Math.trunc(stationMissionData.money - stationContent.reduce((acc, module) => acc + module.cost + ((module.lvl - 1) * 0.1 * module.cost) , 0));
+  console.log("Money lost:", moneyLost);
+  const availableMoney = Math.trunc((stationMissionData.money  - moneyLost) - stationContent.reduce((acc, module) => acc + module.cost + ((module.lvl - 1) * 0.1 * module.cost) , 0));
   const calculateKpi = (keyp: kpi) => {
     console.log("Calculating KPI for:", keyp);
     const content = stationContent.filter((module) => module.missionTypes.includes(stationMissionData.mission.type));
@@ -58,6 +64,7 @@ export default function Station({
         availableMoney={availableMoney}
         stationContent={stationContent}
         updateStationContent={updateStationContent}
+        increaseMoneyLost={increaseMoneyLost}
       />
     </div>
   );

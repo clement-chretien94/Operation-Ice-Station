@@ -7,11 +7,13 @@ interface StationContentProps {
   stationContent: StationContentData;
   availableMoney: number;
   updateStationContent: (content: StationContentData) => void;
+  increaseMoneyLost: (moneyLost: number) => void;
 }
 
 export default function StationContent({
   stationContent,
   updateStationContent,
+  increaseMoneyLost,
   availableMoney
 }: StationContentProps) {
   const MySwal = withReactContent(Swal)
@@ -32,6 +34,7 @@ export default function StationContent({
   };
 
   const removeStationContent = (moduleToRemove: Module) => {
+    increaseMoneyLost(moduleToRemove.cost * 0.5);
     const updatedContent = stationContent.filter(
       (module) => module !== moduleToRemove
     );
