@@ -7,11 +7,13 @@ interface StationContentProps {
   stationContent: StationContentData;
   availableMoney: number;
   updateStationContent: (content: StationContentData) => void;
+  increaseMoneyLost: (moneyLost: number) => void;
 }
 
 export default function StationContent({
   stationContent,
   updateStationContent,
+  increaseMoneyLost,
   availableMoney
 }: StationContentProps) {
   const MySwal = withReactContent(Swal)
@@ -32,6 +34,7 @@ export default function StationContent({
   };
 
   const removeStationContent = (moduleToRemove: Module) => {
+    increaseMoneyLost(moduleToRemove.cost * 0.5);
     const updatedContent = stationContent.filter(
       (module) => module !== moduleToRemove
     );
@@ -71,12 +74,13 @@ export default function StationContent({
       <h3 className="text-lg font-bold mb-2">Contenu de la station</h3>
       <div className="flex flex-col gap-4">
         <StationContentItem
-          title="Hygiène"
+          title='Hygiène'
           type={ModuleType.hygiene}
           data={stationContent.filter(e => e.type === ModuleType.hygiene)}
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="restroom"
         />
         <StationContentItem
           title="Repos"
@@ -85,6 +89,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="bed"
         />
         <StationContentItem
           title="Loisirs"
@@ -93,6 +98,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="chess-pawn"
         />
         <StationContentItem
           title="Technique et métier"
@@ -101,6 +107,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
+          icon="gears"
         />
       </div>
     </div>

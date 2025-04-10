@@ -10,18 +10,18 @@ export const ModuleTypeSubModules = {
   [ModuleType.hygiene]: {
     toilet_standard: {
       name: "Toilettes",
-      description: "Toilettes communes",
+      description: "Toilettes classiques, plutôt confortables",
       cost: 15000,
 
       presencePoint: {
         [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.security]: 15,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.security]: 10,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },
@@ -33,14 +33,14 @@ export const ModuleTypeSubModules = {
       cost: 1000,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
+        [kpi.wellbeing]: 15,
         [kpi.security]: 5,
         [kpi.ecology]: 5,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 10,
+        [kpi.security]: 5,
         [kpi.ecology]: 2,
         [kpi.efficiency]: 0,
       },
@@ -58,7 +58,7 @@ export const ModuleTypeSubModules = {
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
+        [kpi.wellbeing]: 10,
         [kpi.security]: 0,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
@@ -75,14 +75,14 @@ export const ModuleTypeSubModules = {
       cost: 31000,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.wellbeing]: 35,
+        [kpi.security]: 20,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 35,
+        [kpi.security]: 15,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },
@@ -100,14 +100,14 @@ export const ModuleTypeSubModules = {
       cost: 5000,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.wellbeing]: 20 * 2,
+        [kpi.security]: 10,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 10 * 2,
+        [kpi.security]: -5,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },
@@ -119,18 +119,18 @@ export const ModuleTypeSubModules = {
     } as SubModule,
     bed_double: {
       name: "Lit double",
-      description: "Lit double",
+      description: "Lit doubles",
       cost: 3500,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
+        [kpi.wellbeing]: 20,
         [kpi.security]: 5,
         [kpi.ecology]: 5,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 10,
+        [kpi.security]: -10,
         [kpi.ecology]: 2,
         [kpi.efficiency]: 0,
       },
@@ -142,7 +142,7 @@ export const ModuleTypeSubModules = {
     } as SubModule,
     bed_single: {
       name: "Lit simple",
-      description: "Lit simple",
+      description: "Lits simples",
       cost: 2000,
 
       presencePoint: {
@@ -165,18 +165,18 @@ export const ModuleTypeSubModules = {
     } as SubModule,
     air_matress: {
       name: "Matelas gonflable",
-      description: "Matelas gonflable",
+      description: "Matelas gonflables posés par terre",
       cost: 500,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.wellbeing]: 10,
+        [kpi.security]: -10,
         [kpi.ecology]: 10,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 5,
+        [kpi.security]: -20,
         [kpi.ecology]: 5,
         [kpi.efficiency]: 0,
       },
@@ -188,18 +188,18 @@ export const ModuleTypeSubModules = {
     } as SubModule,
     common_room: {
       name: "Salle de repos",
-      description: "Salle de repos commune",
+      description: "Tables, canapés, télé",
       cost: 30000,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.wellbeing]: 150,
+        [kpi.security]: 100,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 5,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 50,
+        [kpi.security]: -20,
         [kpi.ecology]: 0,
         [kpi.efficiency]: -2,
       },
@@ -213,18 +213,18 @@ export const ModuleTypeSubModules = {
   [ModuleType.hobbies]: {
     workout_room: {
       name: "Salle de sport",
-      description: "Salle de sport",
+      description: "Possède des machines de fitness",
       cost: 50000,
 
       presencePoint: {
-        [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.wellbeing]: 200,
+        [kpi.security]: -20,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 5,
       },
       upgradePoint: {
-        [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.wellbeing]: 60,
+        [kpi.security]: -10,
         [kpi.ecology]: 0,
         [kpi.efficiency]: -2,
       },
@@ -234,11 +234,63 @@ export const ModuleTypeSubModules = {
         MissionType.research,
       ],
     } as SubModule,
+    music_room: {
+      name: "Studio de musique",
+      description: "Possède des instruments de musique",
+      cost: 30000,
 
-    /*
-      music_room: "Salle de musique",
-      game_room: "Salle de jeux",
-      cinema_room: "Salle de cinéma",*/
+      presencePoint: {
+        [kpi.wellbeing]: 100,
+        [kpi.security]: -20,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 60,
+        [kpi.security]: -30,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+    } as SubModule,
+    game_room: {
+      name: "Salle de jeux",
+      description: "Pour jouer à des jeux-vidéo ou des jeux de société",
+      cost: 25000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 100,
+        [kpi.security]: 10,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: -10,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 60,
+        [kpi.security]: 20,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: -20,
+      },
+      missionTypes: allMissionTypes,
+    } as SubModule,
+    cinema_studio: {
+      name: "Studio cinema",
+      description: "Possède l'équipement cinématographique de base",
+      cost: 30000,
+
+      presencePoint: {
+        [kpi.wellbeing]: 100,
+        [kpi.security]: -20,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 60,
+        [kpi.security]: -30,
+        [kpi.ecology]: 0,
+        [kpi.efficiency]: 0,
+      },
+      missionTypes: allMissionTypes,
+    } as SubModule,
   },
   [ModuleType.technic]: {
     research_lab: {
@@ -248,13 +300,13 @@ export const ModuleTypeSubModules = {
 
       presencePoint: {
         [kpi.wellbeing]: 25,
-        [kpi.security]: 5,
+        [kpi.security]: 50,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 15,
       },
       upgradePoint: {
         [kpi.wellbeing]: 20,
-        [kpi.security]: 0,
+        [kpi.security]: 10,
         [kpi.ecology]: 0,
         [kpi.efficiency]: 0,
       },

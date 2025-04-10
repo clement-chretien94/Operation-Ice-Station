@@ -3,3 +3,6 @@
 @theme {
     --font-nunito: "Nunito", sans-serif;
 }
+.swal2-radio {
+    display: grid !important;
+}

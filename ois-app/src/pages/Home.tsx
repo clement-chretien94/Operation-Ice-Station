@@ -50,7 +50,7 @@ export default function Home() {
       </div>
       <footer className=" text-gray-400 mt-8">
         <div className="flex justify-center items-center">
-          <p className="text-lg font-bold">
+          {/* <p className="text-lg font-bold">
             Fièrement propulsé par{" "}
             <a
               href="https://aws.amazon.com/fr"
@@ -60,7 +60,7 @@ export default function Home() {
             >
               Amazon Web Services Europe
             </a>
-          </p>
+          </p> */}
         </div>
       </footer>
     </div>
