@@ -9,13 +9,13 @@ export const ModuleTypeSubModules = {
   
         presencePoint: {
           [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.security]: 15,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
           [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.security]: 10,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -28,14 +28,14 @@ export const ModuleTypeSubModules = {
         cost: 1000,
   
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 15,
+          [kpi.security]: 10,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 10,
+          [kpi.security]: 5,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -54,7 +54,7 @@ export const ModuleTypeSubModules = {
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
+          [kpi.wellbeing]: 10,
           [kpi.security]: 0,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
@@ -68,14 +68,14 @@ export const ModuleTypeSubModules = {
         cost: 31000,
   
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 35,
+          [kpi.security]: 20,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 35,
+          [kpi.security]: 15,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -90,14 +90,14 @@ export const ModuleTypeSubModules = {
         cost: 5000,
         
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 20 * 2,
+          [kpi.security]: 10,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 10 * 2,
+          [kpi.security]: -5,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -110,14 +110,14 @@ export const ModuleTypeSubModules = {
         cost: 3500,
         
         presencePoint: {
-          [kpi.wellbeing]: 25,
+          [kpi.wellbeing]: 20,
           [kpi.security]: 5,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 10,
+          [kpi.security]: -10,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -130,14 +130,14 @@ export const ModuleTypeSubModules = {
         cost: 2000,
         
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 40,
+          [kpi.security]: 20,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 15,
+          [kpi.security]: 5,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -150,14 +150,14 @@ export const ModuleTypeSubModules = {
         cost: 500,
   
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 10,
+          [kpi.security]: -10,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 5,
+          [kpi.security]: -20,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -170,14 +170,14 @@ export const ModuleTypeSubModules = {
         cost: 30000,
         
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 150,
+          [kpi.security]: 100,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 50,
+          [kpi.security]: -20,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -192,14 +192,14 @@ export const ModuleTypeSubModules = {
         cost: 50000,
         
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 200,
+          [kpi.security]: -20,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
-          [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.wellbeing]: 60,
+          [kpi.security]: -10,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
@@ -219,14 +219,14 @@ export const ModuleTypeSubModules = {
         cost: 150000,
   
         presencePoint: {
-          [kpi.wellbeing]: 25,
-          [kpi.security]: 5,
+          [kpi.wellbeing]: 0,
+          [kpi.security]: 500,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
         upgradePoint: {
           [kpi.wellbeing]: 20,
-          [kpi.security]: 0,
+          [kpi.security]: -50,
           [kpi.ecology]: 0,
           [kpi.efficiency]: 0,
         },
