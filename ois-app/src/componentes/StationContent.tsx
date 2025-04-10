@@ -86,7 +86,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
-          icon="restroom"
+          icon="bed"
         />
         <StationContentItem
           title="Loisirs"
@@ -95,7 +95,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
-          icon="restroom"
+          icon="chess-pawn"
         />
         <StationContentItem
           title="Technique et métier"
@@ -104,7 +104,7 @@ export default function StationContent({
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
-          icon="restroom"
+          icon="gears"
         />
       </div>
     </div>
