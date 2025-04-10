@@ -7,7 +7,7 @@ import withReactContent from 'sweetalert2-react-content'
 export default function Stations() {
   const stationsMission: StationData[] = [
     {
-      operationName: "Pinguini",
+      operationName: "Sentinelle",
       nbPersonnes: 5,
       money: 1000000000000000000 ,
       mission: {
@@ -16,7 +16,7 @@ export default function Stations() {
       },
     },
     {
-      operationName: "Pinguini 2",
+      operationName: "Pinguini",
       nbPersonnes: 10,
       money: 20000000000000,
       mission: {
@@ -25,7 +25,7 @@ export default function Stations() {
       }
     },
     {
-      operationName: "Pinguini 3",
+      operationName: "Ororion",
       nbPersonnes: 15,
       money: 3000000000000000000,
       mission: {
