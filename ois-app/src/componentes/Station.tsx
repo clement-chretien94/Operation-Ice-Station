@@ -29,7 +29,7 @@ export default function Station({
     <div className="flex flex-col items-center justify-center h-screen bg-gray-100">
       <div className="bg-white p-4 rounded shadow-md w-1/2">
         <div className="flex justify-between mb-4 p-4 bg-gray-200 rounded">
-          {/* Mettre des vrai valeurs ici */}
+          {/* Mettre des vraies valeurs ici */}
           <p>Bien-être: 30%</p>
           <p>Sécurité: 10%</p>
           <p>Écologie: 50%</p>
