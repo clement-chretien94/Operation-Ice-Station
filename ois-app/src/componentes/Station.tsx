@@ -22,18 +22,38 @@ export default function Station({
 
   const increaseMoneyLost = (moneyLostNow: number) => {
     setMoneyLost(moneyLost + moneyLostNow);
-  }
+  };
   console.log("Station content:", stationContent);
   console.log("Money lost:", moneyLost);
-  const availableMoney = Math.trunc((stationMissionData.money  - moneyLost) - stationContent.reduce((acc, module) => acc + module.cost + ((module.lvl - 1) * 0.1 * module.cost) , 0));
+  const availableMoney = Math.trunc(
+    stationMissionData.money -
+      moneyLost -
+      stationContent.reduce(
+        (acc, module) =>
+          acc + module.cost + (module.lvl - 1) * 0.1 * module.cost,
+        0
+      )
+  );
   const calculateKpi = (keyp: kpi) => {
     console.log("Calculating KPI for:", keyp);
-    const content = stationContent.filter((module) => module.missionTypes.includes(stationMissionData.mission.type));
+    const content = stationContent.filter((module) =>
+      module.missionTypes.includes(stationMissionData.mission.type)
+    );
     console.log("Filtered content:", content);
     return (
-      (content.reduce((acc: number, module) => acc + (module.presencePoint?.[keyp] || 0), 0) / stationMissionData.nbPersonnes)
-    + (content.reduce((acc: number, module) => acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes));
-  }
+      content.reduce(
+        (acc: number, module) => acc + (module.presencePoint?.[keyp] || 0),
+        0
+      ) /
+        stationMissionData.nbPersonnes +
+      content.reduce(
+        (acc: number, module) =>
+          acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1),
+        0
+      ) /
+        stationMissionData.nbPersonnes
+    );
+  };
 
   const performance = Object.values(kpi).reduce((acc, keyp) => {
     acc[keyp as kpi] = Math.min(100, calculateKpi(keyp as kpi));
