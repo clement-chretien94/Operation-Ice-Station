@@ -27,6 +27,7 @@ export enum ModuleType {
   hygiene = "Hygiene",
   rest = "Rest",
   hobbies = "Hobbies",
+  technic = "Technique",
 }
 
 
@@ -205,11 +206,29 @@ export const ModuleTypeSubModules = {
         [kpi.ecology]: 1,
       },
     } as SubModule,
+  
     /*
     music_room: "Salle de musique",
     game_room: "Salle de jeux",
     cinema_room: "Salle de cinéma",*/
   },
+  [ModuleType.technic]: {
+    research_lab: {
+      name: "Labo de recherche",
+      description: "Labo polyvalent",
+      cost: 150000,
+      presencePoint: {
+        [kpi.wellbeing]: 10,
+        [kpi.security]: 5,
+        [kpi.ecology]: 10,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: 1,
+        [kpi.security]: 0,
+        [kpi.ecology]: 1,
+      },
+    } as SubModule,
+  }
 };
 // Version avec des valeurs (pas en accords avec qu'a dit le prof)
 

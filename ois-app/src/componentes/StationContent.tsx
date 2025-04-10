@@ -50,6 +50,14 @@ export default function StationContent({
     const updatedContent = stationContent.map((module) => {
       if (module === moduleToUpgrade) {
         const newLevel = module.lvl + 1;
+        if (newLevel > 10) {
+          MySwal.fire({
+            title: "Niveau maximum atteint",
+            text: "Pu possible d'upgrader plu",
+            icon: "error"
+          });
+          return module;
+        }
         return { ...module, lvl: newLevel };
       }
       return module;
@@ -82,6 +90,14 @@ export default function StationContent({
           title="Loisirs"
           type={ModuleType.hobbies}
           data={stationContent.filter(e => e.type === ModuleType.hobbies)}
+          addHandler={addStationContent}
+          removeHandler={removeStationContent}
+          upgradeHandler={upgradeStationContent}
+        />
+        <StationContentItem
+          title="Technique et métier"
+          type={ModuleType.technic}
+          data={stationContent.filter(e => e.type === ModuleType.technic)}
           addHandler={addStationContent}
           removeHandler={removeStationContent}
           upgradeHandler={upgradeStationContent}
