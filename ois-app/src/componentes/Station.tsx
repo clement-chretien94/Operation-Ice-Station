@@ -19,16 +19,33 @@ export default function Station({
   };
 
   console.log("Station content:", stationContent);
-  const availableMoney = Math.trunc(stationMissionData.money - stationContent.reduce((acc, module) => acc + module.cost + ((module.lvl - 1) * 0.1 * module.cost) , 0));
+  const availableMoney = Math.trunc(
+    stationMissionData.money -
+      stationContent.reduce(
+        (acc, module) =>
+          acc + module.cost + (module.lvl - 1) * 0.1 * module.cost,
+        0
+      )
+  );
   const calculateKpi = (keyp: kpi) => {
     console.log("Calculating KPI for:", keyp);
-    const content = stationContent.filter((module) => module.missionTypes.includes(stationMissionData.mission.type));
+    const content = stationContent.filter((module) =>
+      module.missionTypes.includes(stationMissionData.mission.type)
+    );
     console.log("Filtered content:", content);
-    return (content
-    .reduce((acc: number, module) => acc + (module.presencePoint?.[keyp] || 0), 0)
-    + content
-    .reduce((acc: number, module) => acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1), 0) / stationMissionData.nbPersonnes);
-  }
+    return (
+      content.reduce(
+        (acc: number, module) => acc + (module.presencePoint?.[keyp] || 0),
+        0
+      ) +
+      content.reduce(
+        (acc: number, module) =>
+          acc + (module.upgradePoint?.[keyp] || 0) * (module.lvl - 1),
+        0
+      ) /
+        stationMissionData.nbPersonnes
+    );
+  };
 
   const performance = Object.values(kpi).reduce((acc, keyp) => {
     acc[keyp as kpi] = calculateKpi(keyp as kpi);
@@ -40,7 +57,6 @@ export default function Station({
     <div className="flex flex-col items-center justify-center ">
       <div className="bg-white p-4 rounded shadow-md w-full m-2 fixed top-12 z-10">
         <div className="flex justify-between mb-4 p-4 bg-gray-200 rounded">
-          {/* Mettre des vrai valeurs ici */}
           <p>Bien-être: {performance[kpi.wellbeing]}%</p>
           <p>Sécurité: {performance[kpi.security]}%</p>
           <p>Écologie: {performance[kpi.ecology]}%</p>
@@ -52,7 +68,6 @@ export default function Station({
         <p>Nombre de personnes: {stationMissionData.nbPersonnes}</p>
         <p>Argent: {availableMoney} €</p>
         <p>Mission: {stationMissionData.mission.description}</p>
-
       </div>
       <div className="m-30"></div>
       <StationContent
