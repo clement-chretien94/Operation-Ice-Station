@@ -50,10 +50,9 @@ export default function StationContent({
       });
       return;
     }
-
     const result = await MySwal.fire({
       title: "Améliorer le module",
-      html: "Voulez-vous améliorer le module " + moduleToUpgrade.title + " ?<br/>Cette opération vous coûtera <b>" + Math.trunc(moduleToUpgrade.cost * 0.10) + " €</b>",
+      html: "Voulez-vous améliorer le module " + moduleToUpgrade.title + " ?<br/>Cette opération vous coûtera <b>" + Math.trunc(moduleToUpgrade.cost * 0.10).toLocaleString("fr-FR", { style: "currency", currency: "EUR" }) + "</b>",
       icon: "question",
       showCancelButton: true,
       confirmButtonText: "Améliorer",
