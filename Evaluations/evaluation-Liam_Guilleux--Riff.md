@@ -26,8 +26,8 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 # Propositions d'amélioration du cahier des charges
 
-- Proposition 1
-- Proposition 2
+- Proposition 1 : Clarifier la partie pédagogique (ce qu'on doit apprendre en jouant au jeu)
+- Proposition 2 : Corriger les quelques fautes d'orthographes et fautes de frappes
 
 # Propositions d'amélioration du jeu
 
