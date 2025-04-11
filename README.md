@@ -166,7 +166,7 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 - Le développement doit impérativement être compatible avec les systèmes d'exploitation Windows et Linux. La compatibilité avec MacOS serait un avantage supplémentaire apprécié.
 
-- Si le projet inclut une solution Web, celle-ci doit être compatible avec un hébergement de type "serverless", permettant une gestion flexible et évolutive des ressources.
+- Si le projet inclut une solution Web, celle-ci doit être compatible avec un hébergement de type "serverless", permettant une gestion flexible et évolutive des ressources. Le serveur doit être accessible via une connection SSL/TLS (https) avec un certificat valide.
 
 - Les données des joueurs doivent être stockées sur une base de données distante. Chaque partie doit être associée à une clé unique pour permettre aux joueurs de reprendre leur jeu en cours sur un autre appareil.
 
