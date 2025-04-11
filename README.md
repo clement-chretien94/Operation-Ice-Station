@@ -71,7 +71,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
   - Le bien-être des habitants,
   - La sécurité des habitants,
   - Le respect écologique,
-  - L'éfficacité des équipes scientifique et technique 
+  - L'efficacité des équipes scientifique et technique 
 
 **Création des stations**
 
@@ -86,7 +86,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
 *2e station : Pinguini*
 
 - Nouvelle station, nouveau cahier des charges : réalisez vos plans de la même manière que lors de la création de la première station.
-- Votre première station *Pinguini* reçoit un budget de maintenance : vérifiez si le cahier des charges a été modifié au cours de l’année, et ajustez vos plans si nécessaire.
+- Votre première station *Sentinelle* reçoit un budget de maintenance : vérifiez si le cahier des charges a été modifié au cours de l’année, et ajustez vos plans si nécessaire.
 - Lors de la validation de la partie, un compte-rendu annuel vous est fourni pour les deux stations : analysez-le avec attention pour apporter les bonnes améliorations !
 
 *3e station : Aurorion*
@@ -132,7 +132,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
     - Toilette sèche : 1 000 euros
     - Douche commune: 30 000 euros
     - Douches individuelles : 31 000 euros
-    - saut : 100 euros
+    - Seau : 100 euros
   - Repos :
     - Lit superposé : 5 000 euros
     - Lit double : 3 500 euros
