@@ -132,6 +132,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
     - Toilette sèche : 1 000 euros
     - Douche commune: 30 000 euros
     - Douches individuelles : 31 000 euros
+    - saut : 100 euros
   - Repos :
     - Lit superposé : 5 000 euros
     - Lit double : 3 500 euros
@@ -175,4 +176,14 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
 
 ### Fonctionnalités et scénarios avancés
 
-- 
+- Des visualisations des éléments de construction :  
+  Apporter un élément visuel (photo, illustration, ...) aux différents éléments de construction pour garantir la compréhension face aux particularitéx du contexte de l'environnement austral.
+- Visualisation évolutive du plan de la station  :  
+  Permettre à l'aide d'une carte 2D ou 3D de visualiser la position des différents éléments, et permettre au joueur une meilleur comphéhension des caractéristiques géologiques et climatiques particulières.
+- Ajout de choix architectureaux :  
+  - Rajouter des modalités de jeu visant à mettre en avant l'importance du cycle circadien sur le corps humains avec par exemple : 
+      - la possibilité de jouer sur la palette de couleur,
+      - jouer sur l'intencité de la lumière et sa couleur au sein des différentes pièces des stations,
+      - ...
+  - Jouer sur la forme des bâtiments
+  - Permettre le placement des élements au sein d'une pièce de la station dans le but de valoriser au mieux l'espace restreint
