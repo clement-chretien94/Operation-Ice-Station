@@ -4,12 +4,12 @@
 - Membres du groupe : Mélissa Wanner, Florian Schmuck, Clément Chrétien, et Juliette Jean
 - Liens vers les évaluations T4 :
   - [lien du formulaire d'évaluation de Fella Bennounas: ](./Evaluations/evaluation-Fella_Bennounas.md)
-  - [lien du formulaire d'évaluation d'Yvann Dublanc--Soubigou: ](./Evaluations/evaluation-Yvann_Duublanc--Soubigou.md)
+  - [lien du formulaire d'évaluation d'Yvann Dublanc--Soubigou: ](./Evaluations/evaluation-Yvann_Dublanc--Soubigou.md)
   - [lien du formulaire d'évaluation de Liam Guilleux--Riff : ](./Evaluations/evaluation-Liam_Guilleux--Riff.md)
   - [lien du formulaire d'évaluation de Maxime Malys : ](./Evaluations/evaluation-Maxime_Malys.md)
-  - [lien du formulaire d'évaluation de Romert Payalis : ](./Evaluations/evaluation-Romert_Payasli.md)
+  - [lien du formulaire d'évaluation de Romert Payasli : ](./Evaluations/evaluation-Romert_Payasli.md)
   - [lien du formulaire d'évaluation de Guillaume Simon : ](./Evaluations/evaluation-Guillaume_Simon.md)
-  - [lien du formulaire d'évaluation de Nils Wilhem : ](./Evaluations/evaluation-Nils_Wilhelm.md)
+  - [lien du formulaire d'évaluation de Nils Wilhelm : ](./Evaluations/evaluation-Nils_Wilhelm.md)
 
 
 
@@ -29,14 +29,20 @@
 
 ### Captures d'écran
 
-[capture d'écran de la page d'accueil du jeu : ](./ecran_d_accueil.png)
-[capture d'écran de la page de jeu ](./ecran_de_jeu.png)
+![capture d'écran de la page d'accueil du jeu : ](./ecran_d_accueil.png)
+![capture d'écran de la page de jeu ](./ecran_de_jeu.png)
 
 ### Procédures d'installation et d'exécution
 
-**à remplir**
+**tl;dr;** Le jeu est hebergé ici: [https://ois.flo-x.fr](https://ois.flo-x.fr/)
 
-[lien du jeu : ](https://ois.flo-x.fr/)
+Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plusieurs points de présence permettant la mise en cache en périphérie du contenu.
+
+**(NON RECOMMANDÉ)**: Si vous souhaitez utiliser le projet localement:
+1. Installez les dépendances (NodeJS et NPM) selon votre plateforme
+2. Clonez ce repo: `git clone git@git.unistra.fr:t4-6jzs8jr5/t4.git && cd t4`
+3. Installez les modules npm: `npm i --include=dev"
+4. Lancez le serveur "dev": `npm run dev`
 
 ## Cahier des charges
 
@@ -163,7 +169,14 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 ### Contraintes de développement
 
-**à remplir**
+- Le développement doit impérativement être compatible avec les systèmes d'exploitation Windows et Linux. La compatibilité avec MacOS serait un avantage supplémentaire apprécié.
+
+- Si le projet inclut une solution Web, celle-ci doit être compatible avec un hébergement de type "serverless", permettant une gestion flexible et évolutive des ressources.
+
+- Les données des joueurs doivent être stockées sur une base de données distante. Chaque partie doit être associée à une clé unique pour permettre aux joueurs de reprendre leur jeu en cours sur un autre appareil.
+
+- Dans le cas où cette fonctionnalité n'est pas réalisable, le jeu doit fournir une option d'exportation des sauvegardes. Les joueurs devraient pouvoir importer ces sauvegardes sur un autre appareil pour continuer leur progression.
+
 
 ### Fonctionnalités et scénarios avancés
 

@@ -8,7 +8,7 @@ export default function Stations() {
   const stationsMission: StationData[] = [
     {
       operationName: "Sentinelle",
-      nbPersonnes: 100,
+      nbPersonnes: 40,
       money: 750000,
       mission: {
         description: "Stockage",
@@ -17,7 +17,7 @@ export default function Stations() {
     },
     {
       operationName: "Pinguini",
-      nbPersonnes: 80,
+      nbPersonnes: 20,
       money: 600000,
       mission: {
         description: "Transport",
@@ -26,7 +26,7 @@ export default function Stations() {
     },
     {
       operationName: "Ororion",
-      nbPersonnes: 60,
+      nbPersonnes: 10,
       money: 450000,
       mission: {
         description: "Recherche",
