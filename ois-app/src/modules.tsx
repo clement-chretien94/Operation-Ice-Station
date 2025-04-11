@@ -477,13 +477,13 @@ export const ModuleTypeSubModules = {
       presencePoint: {
         [kpi.wellbeing]: 10,
         [kpi.security]: -10,
-        [kpi.ecology]: 0,
+        [kpi.ecology]: 150,
         [kpi.efficiency]: 0,
       },
       upgradePoint: {
         [kpi.wellbeing]: 5,
-        [kpi.security]: -20,
-        [kpi.ecology]: 0,
+        [kpi.security]: -5,
+        [kpi.ecology]: 50,
         [kpi.efficiency]: 0,
       },
       missionTypes: allMissionTypes,
