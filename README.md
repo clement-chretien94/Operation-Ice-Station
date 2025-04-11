@@ -34,9 +34,15 @@
 
 ### Procédures d'installation et d'exécution
 
-**à remplir**
+**tl;dr;** Le jeu est hebergé ici: [https://ois.flo-x.fr](https://ois.flo-x.fr/)
 
-[lien du jeu : ](https://ois.flo-x.fr/)
+Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plusieurs points de présence permettant la mise en cache en périphérie du contenu.
+
+**(NON RECOMMANDÉ)**: Si vous souhaitez utiliser le projet localement:
+1. Installez les dépendances (NodeJS et NPM) selon votre plateforme
+2. Clonez ce repo: `git clone git@git.unistra.fr:t4-6jzs8jr5/t4.git && cd t4`
+3. Installez les modules npm: `npm i --include=dev"
+4. Lancez le serveur "dev": `npm run dev`
 
 ## Cahier des charges
 
