@@ -11,16 +11,6 @@
   - [lien du formulaire d'évaluation de Guillaume Simon : ](./Evaluations/evaluation-Guillaume_Simon.md)
   - [lien du formulaire d'évaluation de Nils Wilhelm : ](./Evaluations/evaluation-Nils_Wilhelm.md)
 
-
-
-## Instructions de fork : 
-
-- forker ce dépôt
-- le nommer du code complet du groupe t4
-- ajouter le lien dans le doc des groupes
-- supprimer les instructions de fork du README.md
-
-
 ## Présentation du projet
 
 ### Opération : Ice Station
@@ -46,22 +36,27 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
 
 ## Cahier des charges
 
-### Objectifs pédagogiques
+### Objectif pédagogique
 
 **Comprendre les enjeux scientifiques, humains et environnementaux liés à l’implantation et à la gestion d’une station de recherche en Antarctique, un milieu extrême hostile.**
 
-#### Objectifs pédagogiques avancés 
+### Objectifs pédagogiques avancés 
 
 **1. Comprendre l’environnement antarctique**
-Identifier les caractéristiques géographiques, climatiques et les contraintes de vie liées à ce milieu extrême et isolé.
+
+  Identifier les caractéristiques géographiques, climatiques et les contraintes de vie liées à ce milieu extrême et isolé.
+
 **2. Relever les défis techniques et logistiques**
-Analyser les enjeux de conception, de construction et de gestion durable d'une station scientifique en Antarctique.
+
+  Analyser les enjeux de conception, de construction et de gestion durable d'une station scientifique en Antarctique.
+
 **3. Explorer les dimensions humaines**
-Comprendre les impacts psychologiques, culturels et sociaux de la vie en communauté dans un environnement isolé et multiculturel.
+
+  Comprendre les impacts psychologiques, culturels et sociaux de la vie en communauté dans un environnement isolé et multiculturel.
 
 #### Références
 
-[lien de la version numérique du livre de Giulia Foscari : Antarctic Resolution](https://antarctic-resolution.org/)
+[lien de la version numérique du livre de Giulia Foscari : Antarctic Resolution](https://antarctic-resolution.org/)  
 [lien du flyer de présentation de la station Concordia](https://institut-polaire.fr/wp-content/uploads/2021/06/Flyer_Concordia.pdf)
 
 ### Description des fonctionnalités
@@ -80,15 +75,15 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 **Création des stations**
 
-*1re station : Pinguini*
+*1re station : Sentinelle*
 
 - Vous intégrez plusieurs composants architecturaux disponibles selon votre budget, répartis entre les modules : hygiène, repos, loisirs, technique, métiers.
 - Chaque action influence vos jauges : bien-être, sécurité, écologie, à vous de faire preuve d’ingéniosité pour atteindre vos objectifs !
 - Une fois vos choix validés, une année passe et un bilan est affiché :
-  - Soyez attentif lors du compte-rendu, car les critères de la station peuvent avoir évolué.
+  - Soyez attentif lors du compte-rendu, car les critères de la station peuvent avoir évolué (ajouts de personnelles au sein de la station, modification des missions effectués, midofications du budget alloué, ...).
 - Fin de la première manche : vous débloquez la deuxième station !
 
-*2e station : Sentinelle*
+*2e station : Pinguini*
 
 - Nouvelle station, nouveau cahier des charges : réalisez vos plans de la même manière que lors de la création de la première station.
 - Votre première station *Pinguini* reçoit un budget de maintenance : vérifiez si le cahier des charges a été modifié au cours de l’année, et ajustez vos plans si nécessaire.
@@ -180,5 +175,4 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 ### Fonctionnalités et scénarios avancés
 
-**à remplir**
-
+- 
