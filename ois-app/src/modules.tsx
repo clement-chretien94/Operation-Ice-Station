@@ -46,6 +46,25 @@ export const ModuleTypeSubModules = {
       },
       missionTypes: [MissionType.research],
     } as SubModule,
+    bucket: {
+      name: "Seau",
+      description: "Juste un seau",
+      cost: 100,
+
+      presencePoint: {
+        [kpi.wellbeing]: -20,
+        [kpi.security]: -20,
+        [kpi.ecology]: 50,
+        [kpi.efficiency]: -20,
+      },
+      upgradePoint: {
+        [kpi.wellbeing]: -10,
+        [kpi.security]: -5,
+        [kpi.ecology]: 30,
+        [kpi.efficiency]: -5,
+      },
+      missionTypes: allMissionTypes,
+    } as SubModule,
     shower_shared: {
       name: "Douche commune",
       description: "Douches communes",

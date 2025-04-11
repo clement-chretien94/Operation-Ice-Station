@@ -40,7 +40,7 @@ export default function Station({
       module.missionTypes.includes(stationMissionData.mission.type)
     );
     console.log("Filtered content:", content);
-    return (
+    const result = (
       content.reduce(
         (acc: number, module) => acc + (module.presencePoint?.[keyp] || 0),
         0
@@ -53,6 +53,7 @@ export default function Station({
       ) /
         stationMissionData.nbPersonnes
     );
+    return Math.max(result, 0);
   };
 
   const performance = Object.values(kpi).reduce((acc, keyp) => {
