@@ -170,7 +170,7 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 - Les données des joueurs doivent être stockées sur une base de données distante. Chaque partie doit être associée à une clé unique pour permettre aux joueurs de reprendre leur jeu en cours sur un autre appareil.
 
-- Dans le cas où cette fonctionnalité n'est pas réalisable, le jeu doit fournir une option d'exportation des sauvegardes. Les joueurs devraient pouvoir importer ces sauvegardes sur un autre appareil pour continuer leur progression.
+  - Dans le cas où cette fonctionnalité n'est pas réalisable, le jeu doit fournir une option d'exportation des sauvegardes. Les joueurs devraient pouvoir importer ces sauvegardes sur un autre appareil pour continuer leur progression.
 
 
 ### Fonctionnalités et scénarios avancés
