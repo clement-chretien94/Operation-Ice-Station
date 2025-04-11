@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { kpi, StationContentData, StationData } from "../types";
 import StationContent from "./StationContent";
 
