@@ -45,6 +45,11 @@ export default function Stations() {
   const [stationThreeContent, setStationThreeContent] =
     useState<StationContentData>([]);
 
+
+  const [stationOneMoneyLost, setStationOneMoneyLost] = useState(0);
+  const [stationTwoMoneyLost, setStationTwoMoneyLost] = useState(0);
+  const [stationThreeMoneyLost, setStationThreeMoneyLost] = useState(0);
+
   const [numStation, setNumStation] = useState(0);
   const [year, setYear] = useState(0);
 
@@ -61,6 +66,17 @@ export default function Stations() {
       setStationThreeContent(content);
     }
   };
+
+  const setStationMoneyLost = (station: number, moneyLost: number) => {
+    if (station === 0) {
+      setStationOneMoneyLost(moneyLost);
+    } else if (station === 1) {
+      setStationTwoMoneyLost(moneyLost);
+    } else if (station === 2) {
+      setStationThreeMoneyLost(moneyLost);
+    }
+  };
+
 
   return (
     <>
@@ -126,6 +142,14 @@ export default function Stations() {
               : stationThreeContent
           }
           setStationContent={setStationContent}
+          moneyLost={
+            numStation === 0
+              ? stationOneMoneyLost
+              : numStation === 1
+              ? stationTwoMoneyLost
+              : stationThreeMoneyLost
+          }
+          setStationMoneyLost={setStationMoneyLost}
         />
       </main>
     </>

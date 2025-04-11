@@ -7,6 +7,8 @@ interface StationProps {
   stationMissionData: StationData;
   stationContent: StationContentData;
   setStationContent: (station: number, content: StationContentData) => void;
+  moneyLost: number;
+  setStationMoneyLost: (station: number, moneyLost: number) => void;
 }
 
 export default function Station({
@@ -14,14 +16,15 @@ export default function Station({
   stationMissionData,
   stationContent,
   setStationContent,
+  moneyLost,
+  setStationMoneyLost,
 }: StationProps) {
-  const [moneyLost, setMoneyLost] = useState(0);
   const updateStationContent = (newContent: StationContentData) => {
     setStationContent(numStation, newContent); // Met à jour le contenu de la station actuelle
   };
 
   const increaseMoneyLost = (moneyLostNow: number) => {
-    setMoneyLost(moneyLost + moneyLostNow);
+    setStationMoneyLost(numStation, moneyLost + moneyLostNow);
   };
   console.log("Station content:", stationContent);
   console.log("Money lost:", moneyLost);
