@@ -42,7 +42,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
 
 ### Objectifs pédagogiques avancés 
 
-**1. Comprendre l’environnement antarctique**
+**1. Comprendre l’environnement de l'Antarctique**
 
   Identifier les caractéristiques géographiques, climatiques et les contraintes de vie liées à ce milieu extrême et isolé.
 
@@ -56,7 +56,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
 
 #### Références
 
-[lien de la version numérique du livre de Giulia Foscari : Antarctic Resolution](https://antarctic-resolution.org/)  
+[lien de la version numérique du livre de Giulia Foscari : Antarctic Resolution](https://antarctic-resolution.org/)\
 [lien du flyer de présentation de la station Concordia](https://institut-polaire.fr/wp-content/uploads/2021/06/Flyer_Concordia.pdf)
 
 ### Description des fonctionnalités
