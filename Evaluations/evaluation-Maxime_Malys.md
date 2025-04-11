@@ -27,12 +27,26 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 # Propositions d'amélioration du cahier des charges
 
 - Proposition 1
+
+  Petite relecture pour corriger les fautes d'orthographes.
+
 - Proposition 2
+
+  
 
 # Propositions d'amélioration du jeu
 
 - Proposition 1
+
+  Avoir une indication visuelle ou écrite des caractéristiques sur lesquelles chaque batiment influe (Par exemple si on choisit de construire des toilettes sèches, indiquer que ça diminue la sécurité mais que ça augmente une autre caractéristique.)
+
 - Proposition 2
+
+  Mis à part le budget mis à notre disposition, on se sent pas une réelle différence entre les différentes stations. Peut-être faire en sorte que chaque station ait des batiments spécifiques ou que des choix faits pour une station précédente ait des conséquences sur la station suivante.
+
+- Proposition 3
+  
+  On se sentirait plus investi dans le jeu si nos choix avaient certaines conséquences. Imaginons qu'on néglige complètement l'hygiène ou la sécurité, ce serait pas mal d'avoir un message comme quoi 3 de nos habitants sont morts ou quelque chose de similaire. 
 
 ## Grille d'évaluation T2 (à remplir par les membres du groupe T4)
 
@@ -90,42 +104,46 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 ## GIT 
 - Organisation
   - [ ] Les fichiers sources suivent une organisation et des règles de nommage clairement établie.
-  - [ ] Les fichiers sources sont tous partagés et organisés.
-  - [x] Certains fichiers sources ne sont pas partagés ou leur organisation laisse à désirer.
+  - [x] Les fichiers sources sont tous partagés et organisés.
+  - [ ] Certains fichiers sources ne sont pas partagés ou leur organisation laisse à désirer.
 - Versioning
-  - [ ] La granularité des commits est pertinente et les commits sont clairement et systématique renseignés.
+  - [x] La granularité des commits est pertinente et les commits sont clairement et systématique renseignés.
   - [ ] La granularité des commits n'est pas pertinente ou les commits ne sont pas clairement et systématiquement renseignés.
-  - [x] La granularité des commits n'est pas pertinente et les commits ne sont pas clairement et systématiquement renseignés.
+  - [ ] La granularité des commits n'est pas pertinente et les commits ne sont pas clairement et systématiquement renseignés.
 - Droits d'accès
-  - [ ] Julien Gossa est owner du dépôt GIT et ce dépôt est accessible à tous.
+  - [x] Julien Gossa est owner du dépôt GIT et ce dépôt est accessible à tous.
   - [ ] Julien Gossa est owner du dépôt GIT.
-  - [x] Julien Gossa n'est pas owner du dépôt GIT.
+  - [ ] Julien Gossa n'est pas owner du dépôt GIT.
 
 Justifications :
 
+Les commits sont tous nommés et les fichiers bien organisés, c'est bien.
+
 ## Prototype
 - Installation
-  - [ ] Le prototype s'installe sans effort.
+  - [x] Le prototype s'installe sans effort.
   - [ ] Le prototype s'installe en suivant une procédure.
-  - [x] Le prototype ne s'installe pas.
+  - [ ] Le prototype ne s'installe pas.
 - Exécution
-  - [ ] Le prototype s'exécute en cliquant sur une icône.
+  - [x] Le prototype s'exécute en cliquant sur une icône.
   - [ ] Le prototype s'exécute en suivant une procédure.
-  - [x] Le prototype ne s'exécute pas
+  - [ ] Le prototype ne s'exécute pas
 - Stabilité
-  - [ ] Le prototype est parfaitement stable
+  - [x] Le prototype est parfaitement stable
   - [ ] Le prototype est rarement instable
-  - [x] Le prototype est instable
+  - [ ] Le prototype est instable
 - Affordabilité
   - [ ] Toutes les instructions de jeu sont incluses dans le prototype au cours d'une partie normale.
-  - [ ] Les instructions de jeu sont sous forme d'un manuel ou d'un tutoriel à part.
-  - [x] Les instructions de jeu ne sont pas données.
+  - [x] Les instructions de jeu sont sous forme d'un manuel ou d'un tutoriel à part.
+  - [ ] Les instructions de jeu ne sont pas données.
 - Transmission du concept
-  - [ ] J'ai appris quelque chose en jouant.
+  - [x] J'ai appris quelque chose en jouant.
   - [ ] J'ai eu de l'intérêt en jouant, mais sans rien apprendre.
-  - [x] Je n'ai pas eu d'intérêt en jouant.
+  - [ ] Je n'ai pas eu d'intérêt en jouant.
 
 Résumer en une phrase ce que vous avez éventuellement appris :
+
+Les missions en Antarctique c'est loin d'être une partie de plaisir. Surtout si on a que des toilettes sèches à disposition. Je trouve que le sujet choisi est vraiment super intéressant.
 
 Autres justifications :
 
@@ -133,14 +151,14 @@ Autres justifications :
 
 - Présentation du projet
   - [ ] Cette partie est informative et succincte (1 phrase).
-  - [ ] Cette partie est informative.
+  - [x] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Captures d'écran
-  - [ ] Plusieurs captures d'écran soignées sont données.
+  - [x] Plusieurs captures d'écran soignées sont données.
   - [ ] Une capture d'écran est donnée.
   - [ ] Aucune capture d'écran n'est donnée.
 - Procédures d'installation et d'exécution
-  - [ ] Cette partie est informative et succincte (1 phrase).
+  - [x] Cette partie est informative et succincte (1 phrase).
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 
@@ -149,45 +167,46 @@ Autres justifications :
 Pour un exemple de ce qui est attenu, voir https://gitlab.unistra.fr/T234/t4-exemple
 
 - Objectifs pédagogiques
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Objectifs pédagogiques avancés 
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Références
   - [ ] Cette partie est informative et correspond au style de l'exemple.
-  - [ ] Cette partie est informative.
+  - [x] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Description des fonctionnalités (hors interface et actions)
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Interface
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Actions du joueur
   - [ ] Cette partie est informative et correspond au style de l'exemple.
-  - [ ] Cette partie est informative.
+  - [x] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Scénarios
   - [ ] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
-  - [ ] Cette partie n'est pas informative.
+  - [x] Cette partie n'est pas informative.
 - Contraintes de développement
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Fonctionnalités et scénarios avancés
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 
 
 ## Résultat T4
-- Total d'item « Excellent » (2 point) : 
-- Total d'item « Satisfaisant » (1 point) : 
-- Total d'item « Insatisfaisant » (0 point) :
-- total des points (sur 50) :
+- Total d'item « Excellent » (2 point) : 14 x 2 = 28 pts
+- Total d'item « Satisfaisant » (1 point) :  5 pts
+- Total d'item « Insatisfaisant » (0 point) : 1
+
+- total des points (sur 50) : 33
