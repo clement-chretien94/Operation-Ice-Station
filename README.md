@@ -42,7 +42,7 @@ Le jeu est hébergé sur un système distribué sur plusieurs serveurs avec plus
 
 ### Objectifs pédagogiques avancés 
 
-**1. Comprendre l’environnement antarctique**
+**1. Comprendre l’environnement de l'Antarctique**
 
   Identifier les caractéristiques géographiques, climatiques et les contraintes de vie liées à ce milieu extrême et isolé.
 
