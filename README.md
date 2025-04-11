@@ -4,12 +4,12 @@
 - Membres du groupe : Mélissa Wanner, Florian Schmuck, Clément Chrétien, et Juliette Jean
 - Liens vers les évaluations T4 :
   - [lien du formulaire d'évaluation de Fella Bennounas: ](./Evaluations/evaluation-Fella_Bennounas.md)
-  - [lien du formulaire d'évaluation d'Yvann Dublanc--Soubigou: ](./Evaluations/evaluation-Yvann_Duublanc--Soubigou.md)
+  - [lien du formulaire d'évaluation d'Yvann Dublanc--Soubigou: ](./Evaluations/evaluation-Yvann_Dublanc--Soubigou.md)
   - [lien du formulaire d'évaluation de Liam Guilleux--Riff : ](./Evaluations/evaluation-Liam_Guilleux--Riff.md)
   - [lien du formulaire d'évaluation de Maxime Malys : ](./Evaluations/evaluation-Maxime_Malys.md)
-  - [lien du formulaire d'évaluation de Romert Payalis : ](./Evaluations/evaluation-Romert_Payasli.md)
+  - [lien du formulaire d'évaluation de Romert Payasli : ](./Evaluations/evaluation-Romert_Payasli.md)
   - [lien du formulaire d'évaluation de Guillaume Simon : ](./Evaluations/evaluation-Guillaume_Simon.md)
-  - [lien du formulaire d'évaluation de Nils Wilhem : ](./Evaluations/evaluation-Nils_Wilhelm.md)
+  - [lien du formulaire d'évaluation de Nils Wilhelm : ](./Evaluations/evaluation-Nils_Wilhelm.md)
 
 
 
