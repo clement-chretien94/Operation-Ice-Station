@@ -158,7 +158,14 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 ### Contraintes de développement
 
-**à remplir**
+- Le développement doit impérativement être compatible avec les systèmes d'exploitation Windows et Linux. La compatibilité avec MacOS serait un avantage supplémentaire apprécié.
+
+- Si le projet inclut une solution Web, celle-ci doit être compatible avec un hébergement de type "serverless", permettant une gestion flexible et évolutive des ressources.
+
+- Les données des joueurs doivent être stockées sur une base de données distante. Chaque partie doit être associée à une clé unique pour permettre aux joueurs de reprendre leur jeu en cours sur un autre appareil.
+
+- Dans le cas où cette fonctionnalité n'est pas réalisable, le jeu doit fournir une option d'exportation des sauvegardes. Les joueurs devraient pouvoir importer ces sauvegardes sur un autre appareil pour continuer leur progression.
+
 
 ### Fonctionnalités et scénarios avancés
 
