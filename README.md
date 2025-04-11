@@ -57,6 +57,7 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 [lien de la version numérique du livre de Giulia Foscari : Antarctic Resolution](https://antarctic-resolution.org/)
 [lien du flyer de présentation de la station Concordia](https://institut-polaire.fr/wp-content/uploads/2021/06/Flyer_Concordia.pdf)
+
 ### Description des fonctionnalités
 
 #### Déroulement d'une partie
@@ -105,15 +106,16 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 - Bouton “*Opération : Ice Station*” : Fin de la partie en cours et retour à l’accueil
 - Boutons de navigation par station : une station débloquée par tour
-- Bouton “*→ Prochaine année*” : permet de valider les actions et passer à l’année suivante
+- Bouton “*→ Prochaine année*” : permet de valider les actions et passer à l’année suivante 
 
 **Bandeau récapitulatif (statique) :**
 
 - Nom de la station
 - Indicateurs clés en pourcentage : bien-être, sécurité, respect de l’écologie et l'éfficacité des équipes scientifique et technique
   - Calcul des indicateurs : 
-  **à remplir**
+    - Pour chaque manche, le joueur a 100 points dans la catégorie bien-etre et 100 points dans la catégorie sécurité. Chaque module ajoute ou retire des points au joueurs 
 
+    - Une autre méthode de calcul est envisagable à condition que cette méthode renvoie un pourcentage.
 - Cahier des charges :
 
   - Nombre de personnes à accueillir au sein de la station
@@ -122,7 +124,7 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
 
 **Modules de construction :**
 
-- Chaque module propose plusieurs éléments architecturaux avec leur coût respectif
+- Plusieurs éléments architecturaux sont mis a dispositions du joueur pour lui permettre de concevoir les différentes stations. Ils sont repartit en modules en référence aux différentes pièces de la station.
 - Les modules et leur éléments : 
   - Hygiène : 
     - Toilettes : 15 000 euros
@@ -152,8 +154,11 @@ Comprendre les impacts psychologiques, culturels et sociaux de la vie en communa
     - Poubelle : 10 000 euros
     - Panneaux solaires : 50 000 euros
     - Générateur diesel : 20 000 euros
-- Chaque module peut être modifié ou supprimé :
-  **à remplir**
+
+  Ces exemples restent une base qui peuvent être étoffé pour les besoins du jeu.
+- Chaque élément d'un module peut être modifié ou supprimé :
+  - La modification d'un élément peut permettre d'augmenter son nombre ou sa qualité
+  - La suppression après validation des plans ne permet pas de récupérer l'intégralité de l'argent initialement alloués : seulement 60% du prix de l'élément
 
 
 ### Contraintes de développement
