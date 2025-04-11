@@ -29,8 +29,8 @@
 
 ### Captures d'écran
 
-[capture d'écran de la page d'accueil du jeu : ](./ecran_d_accueil.png)
-[capture d'écran de la page de jeu ](./ecran_de_jeu.png)
+![capture d'écran de la page d'accueil du jeu : ](./ecran_d_accueil.png)
+![capture d'écran de la page de jeu ](./ecran_de_jeu.png)
 
 ### Procédures d'installation et d'exécution
 
